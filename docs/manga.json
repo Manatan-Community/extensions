@@ -11669,9 +11669,9 @@
     "id": "soraraw",
     "packageId": "soraraw",
     "name": "SoraRaw",
-    "versionName": "1.0.7",
-    "version": "1.0.7",
-    "versionCode": 8,
+    "versionName": "1.0.8",
+    "version": "1.0.8",
+    "versionCode": 9,
     "contentType": "manga",
     "media": "manga",
     "mediaKind": "manga",
@@ -11681,9 +11681,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/soraraw.manatan2",
     "packagePath": "packages/manga/ja/soraraw.manatan2",
-    "sha256": "652affd0ed38b841fca349d8c21f7f99bc7f45854ed8a64182cd691cbb539970",
-    "size": 1746940,
-    "sizeBytes": 1746940,
+    "sha256": "106afe43ac688c5d17bc4c609241287e79ea814d6891054f85ea70b6bddcb0b6",
+    "size": 1818090,
+    "sizeBytes": 1818090,
     "iconUrl": "icons/manga/ja/soraraw.png",
     "sourceIds": [
       "soraraw"
@@ -11694,7 +11694,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "d5ec9eb06ee1b85320205efa8adb2c7ec06f28f349a5225f6f794596874cdc3d7e1c51af486c1c63ffb81aba764918a878690dae1f9571a377dfb9bfb113e80f"
+      "signature": "e7a3afd91047dc672b33b0b4264e9348c4aa44fb7b25f8f4e6dfec3888980564fe5e553e6907d4205696cf0b8acbb606effbb558e486f16bb27b38824238df0b"
     },
     "sources": [
       {
@@ -11748,15 +11748,15 @@
       "schemaVersion": 2,
       "id": "soraraw",
       "name": "SoraRaw",
-      "version": "1.0.7",
-      "versionCode": 8,
+      "version": "1.0.8",
+      "versionCode": 9,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "manga",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "d5ec9eb06ee1b85320205efa8adb2c7ec06f28f349a5225f6f794596874cdc3d7e1c51af486c1c63ffb81aba764918a878690dae1f9571a377dfb9bfb113e80f"
+        "signature": "e7a3afd91047dc672b33b0b4264e9348c4aa44fb7b25f8f4e6dfec3888980564fe5e553e6907d4205696cf0b8acbb606effbb558e486f16bb27b38824238df0b"
       },
       "description": "Japanese raw manga from SoraRaw.",
       "author": "Manatan Community",
@@ -11769,6 +11769,7 @@
         "network": {
           "allow": [
             "https://soraraw.com",
+            "https://challenges.cloudflare.com",
             "https://i.mangaraw.lat",
             "https://api.mangarawgo.site",
             "https://lh1.rawcontent.top",
@@ -11777,8 +11778,8 @@
             "https://lh4.rawcontent.top"
           ]
         },
-        "webview": false,
-        "cookies": false,
+        "webview": true,
+        "cookies": true,
         "storage": false,
         "assets": false,
         "javascript": false,
