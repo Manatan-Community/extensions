@@ -17,9 +17,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/all/hitomi.manatan2",
     "packagePath": "packages/manga/all/hitomi.manatan2",
-    "sha256": "44635a6b8e90a02b0dc0d07f96e4ee3b99261eaa929e9586329d7fea72644da5",
-    "size": 1510107,
-    "sizeBytes": 1510107,
+    "sha256": "92ca02fa92fb1a6f9adc725d16563bfeda622eba61e7debd6f9d8c222f2069f0",
+    "size": 1509958,
+    "sizeBytes": 1509958,
     "iconUrl": "icons/manga/all/hitomi.png",
     "sourceIds": [
       "hitomi",
@@ -80,7 +80,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "6608f18cdba318f353bc5f0c0e6dd606c2197e25e73711bc234c88485dd9a483110121b4deb648c28f76183ab3e48d378a1716c9937f44d3a7dd8f3f66deaf09"
+      "signature": "960adda8b0db94ede9c97d114b175d29d65e945b8801116f4963a6ea7966c5d64cc6625da95c27646afb3d5d6d4bc9f9c632c9476f40b82f2b38b1aa97506205"
     },
     "sources": [
       {
@@ -1240,7 +1240,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "6608f18cdba318f353bc5f0c0e6dd606c2197e25e73711bc234c88485dd9a483110121b4deb648c28f76183ab3e48d378a1716c9937f44d3a7dd8f3f66deaf09"
+        "signature": "960adda8b0db94ede9c97d114b175d29d65e945b8801116f4963a6ea7966c5d64cc6625da95c27646afb3d5d6d4bc9f9c632c9476f40b82f2b38b1aa97506205"
       },
       "description": "Adult manga and image galleries from Hitomi.la, with separate language-specific sources, binary-index search, filters, and direct reader images.",
       "author": "Manatan Community",
@@ -2437,9 +2437,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/all/mangadex.manatan2",
     "packagePath": "packages/manga/all/mangadex.manatan2",
-    "sha256": "951024ba42bb398019dbad31bcf84f37dfab0cdc4e7d3f944fc174a7c2e494b3",
-    "size": 633145,
-    "sizeBytes": 633145,
+    "sha256": "04b3b68192271db888451230ead1cff332fcc86fbb80d0d5eab3714c64de6eb8",
+    "size": 632882,
+    "sizeBytes": 632882,
     "iconUrl": "icons/manga/all/mangadex.png",
     "sourceIds": [
       "mangadex-af",
@@ -2570,7 +2570,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "787dbba624089f44bcfa82c7b2a2c2fe02741ed2b818d364dfafa754c0d16e88b3885b2dd827dcb0beb0dbdc82695eb2e256547ec06620827e4e1db9609d260c"
+      "signature": "fa9185aa70293283aec6cd8361b9049497aed331ebf6fad66ae617f9d72e43f14478a0256d289bd1734a082e5ace7a90e9a9c958b778b587eaf4ce17a842b701"
     },
     "sources": [
       {
@@ -6185,7 +6185,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "787dbba624089f44bcfa82c7b2a2c2fe02741ed2b818d364dfafa754c0d16e88b3885b2dd827dcb0beb0dbdc82695eb2e256547ec06620827e4e1db9609d260c"
+        "signature": "fa9185aa70293283aec6cd8361b9049497aed331ebf6fad66ae617f9d72e43f14478a0256d289bd1734a082e5ace7a90e9a9c958b778b587eaf4ce17a842b701"
       },
       "description": "MangaDex language-specific sources through its public API, restricted to safe and suggestive titles.",
       "author": "Manatan Community",
@@ -9839,9 +9839,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/all/mangafire.manatan2",
     "packagePath": "packages/manga/all/mangafire.manatan2",
-    "sha256": "7407dd84ab0c9247ac261b2d84faa9f786445796c07a793112f2572a476b5820",
-    "size": 2071755,
-    "sizeBytes": 2071755,
+    "sha256": "d839f6dab7a11a101527abdacb7dd4fdbf1fe2b4245905009de2e8f3cd868d04",
+    "size": 2069415,
+    "sizeBytes": 2069415,
     "iconUrl": "icons/manga/all/mangafire.png",
     "sourceIds": [
       "mangafire",
@@ -9864,7 +9864,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "739199018deb319f18f7c54647465b23377a5807c564898bfa6ad2ee1c1d0ba52e97550ec760a4af5ff21ac765a2d0deb2bed9ed69a9a2118cf303db598f7709"
+      "signature": "9a667134e6a8cc446d89f26511a9d2ab7f2d312c7be80b767b9d5a99385feae7acbf5b1745ebbb463c863482476e01958afb842fbf51a87af6705d0b73f3fb0c"
     },
     "sources": [
       {
@@ -10181,7 +10181,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "739199018deb319f18f7c54647465b23377a5807c564898bfa6ad2ee1c1d0ba52e97550ec760a4af5ff21ac765a2d0deb2bed9ed69a9a2118cf303db598f7709"
+        "signature": "9a667134e6a8cc446d89f26511a9d2ab7f2d312c7be80b767b9d5a99385feae7acbf5b1745ebbb463c863482476e01958afb842fbf51a87af6705d0b73f3fb0c"
       },
       "description": "MangaFire language-specific sources with Mihon-aligned filters, volume and duplicate-release preferences, corrected chapter numbering, bounded captcha recovery, and fail-closed content filtering.",
       "author": "Manatan Community",
@@ -10546,9 +10546,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ar/manga3asq.manatan2",
     "packagePath": "packages/manga/ar/manga3asq.manatan2",
-    "sha256": "0b00dd3210082ddd3b2e977ed9daeefc71392529d12397f27434ae6b8dd111fc",
-    "size": 1121213,
-    "sizeBytes": 1121213,
+    "sha256": "68198e6c410f8be0df42c3cf08f3caf9a6f340abf3388d854c11ad30627de8a4",
+    "size": 1121195,
+    "sizeBytes": 1121195,
     "iconUrl": "icons/manga/ar/manga3asq.png",
     "sourceIds": [
       "manga3asq"
@@ -10559,7 +10559,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "618f080abf8c901b9b2bf1660b113acd41245733765b6e8b5904611bbd134f03c0810470def215de0d56d142617cc719f10d93619a404d71e7e814b08b1a2903"
+      "signature": "6a51f172992761d391de080cabd7e70a5b82dd695cdc3a0fc293e3fb5dcc693056fa3e5a4b48ecee68dea1c4cc41ad1f0360e6e1d8bd5018379be532400f2004"
     },
     "sources": [
       {
@@ -10619,7 +10619,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "618f080abf8c901b9b2bf1660b113acd41245733765b6e8b5904611bbd134f03c0810470def215de0d56d142617cc719f10d93619a404d71e7e814b08b1a2903"
+        "signature": "6a51f172992761d391de080cabd7e70a5b82dd695cdc3a0fc293e3fb5dcc693056fa3e5a4b48ecee68dea1c4cc41ad1f0360e6e1d8bd5018379be532400f2004"
       },
       "description": "Arabic manga from Manga Al-3asq with catalog filters and direct chapter pages.",
       "author": "Manatan Community",
@@ -10714,9 +10714,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/mokuro.manatan2",
     "packagePath": "packages/manga/ja/mokuro.manatan2",
-    "sha256": "3b61ce6cd024cead15773f6460e19c2b06e16f573062e526e3a9feaae9861284",
-    "size": 686224,
-    "sizeBytes": 686224,
+    "sha256": "53e7d0cf19d01f5c63edc57e2f0b33d269c72ab66fbeb21112a06a78ddec842e",
+    "size": 686664,
+    "sizeBytes": 686664,
     "iconUrl": "icons/manga/ja/mokuro.png",
     "sourceIds": [
       "mokuro"
@@ -10727,7 +10727,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "4ae8e5885ddf618a170b71e80edca6017ddb79af0e4f0a28b2c0b0aa9db74cd5fe2bc47c489be3ab3705f54751dd056057719d5098780c6dfcbefb19ca7d9601"
+      "signature": "65cfd7f0a0d7cb228bd27552b508737cac44fc9d28fa0803d671fb68c3fd41d18658c1e88d581e83d0381b06a2ef9f9de261c8f5085eac8cffd43684c503d80e"
     },
     "sources": [
       {
@@ -10801,7 +10801,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "4ae8e5885ddf618a170b71e80edca6017ddb79af0e4f0a28b2c0b0aa9db74cd5fe2bc47c489be3ab3705f54751dd056057719d5098780c6dfcbefb19ca7d9601"
+        "signature": "65cfd7f0a0d7cb228bd27552b508737cac44fc9d28fa0803d671fb68c3fd41d18658c1e88d581e83d0381b06a2ef9f9de261c8f5085eac8cffd43684c503d80e"
       },
       "description": "Japanese OCR manga from Mokuro Bunko's WebDAV catalog, read directly from ranged remote CBZ archives.",
       "author": "Manatan Community",
@@ -10910,9 +10910,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/nekoraw.manatan2",
     "packagePath": "packages/manga/ja/nekoraw.manatan2",
-    "sha256": "380a093215033f9527c54c76897addc183d090dfa62691b9782279bbd2db8d3e",
-    "size": 1112903,
-    "sizeBytes": 1112903,
+    "sha256": "247957b768040b9205808bd9dcbd06dd7592ae39b2b4a455a8926d2ccaeaea96",
+    "size": 1112593,
+    "sizeBytes": 1112593,
     "iconUrl": "icons/manga/ja/nekoraw.png",
     "sourceIds": [
       "nekoraw"
@@ -10923,7 +10923,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "528e4b945a46fa62623b9d93e4992edb0e1b83a3d422393bf212edf7fa0bf1a02a0843a6f9e4661c4fa756c424abc92fb64eb96acfd79cb682f2b9d7a615f20f"
+      "signature": "cc1e75fa72d2f1c63a18830a95d2cc3f8ae50ec103e499b598dbf182b9826592711c902ad5e66ef5692f755f64168886f651113d6599fedca0ed698e6d56dc08"
     },
     "sources": [
       {
@@ -11013,7 +11013,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "528e4b945a46fa62623b9d93e4992edb0e1b83a3d422393bf212edf7fa0bf1a02a0843a6f9e4661c4fa756c424abc92fb64eb96acfd79cb682f2b9d7a615f20f"
+        "signature": "cc1e75fa72d2f1c63a18830a95d2cc3f8ae50ec103e499b598dbf182b9826592711c902ad5e66ef5692f755f64168886f651113d6599fedca0ed698e6d56dc08"
       },
       "description": "Japanese raw manga from MangaRaw (formerly KuroNavi/NekoRaw).",
       "author": "Manatan Community",
@@ -11146,9 +11146,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/piccoma.manatan2",
     "packagePath": "packages/manga/ja/piccoma.manatan2",
-    "sha256": "db733c3737d03092b1ed4b4088cce4e4b439627dad17c9926488f29e9cfc1a21",
-    "size": 2601003,
-    "sizeBytes": 2601003,
+    "sha256": "ed3980d155872fe7546aa962c852c1d0990ac38a272cd0a22aa529a8a9c281b7",
+    "size": 2599231,
+    "sizeBytes": 2599231,
     "iconUrl": "icons/manga/ja/piccoma.png",
     "sourceIds": [
       "piccoma"
@@ -11159,7 +11159,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "c4483f016d161aedadb9ec29a0e9013849a4fec5e369705da8c3a9d43167ca422b85367097a6150e85dce3b45d3c7a876533268ab23cfc6c5e49b07c56db8a04"
+      "signature": "dd52217c8d03b443bb622ef9e101f28b0ed256b1c43012bd0ea0e93dd237c743441cd976c7a874a48e75582335a2afcb77093843e172670db6fb0d22b4a22f00"
     },
     "sources": [
       {
@@ -11226,7 +11226,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "c4483f016d161aedadb9ec29a0e9013849a4fec5e369705da8c3a9d43167ca422b85367097a6150e85dce3b45d3c7a876533268ab23cfc6c5e49b07c56db8a04"
+        "signature": "dd52217c8d03b443bb622ef9e101f28b0ed256b1c43012bd0ea0e93dd237c743441cd976c7a874a48e75582335a2afcb77093843e172670db6fb0d22b4a22f00"
       },
       "description": "Japanese manga and SMARTOON from Piccoma. Product and reader access requires a network in Japan. Purchases and wait-free claims must be completed on Piccoma.",
       "author": "Manatan Community",
@@ -11339,9 +11339,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/raw1001.manatan2",
     "packagePath": "packages/manga/ja/raw1001.manatan2",
-    "sha256": "b0d0d413482c0d88da15667a25943ba56003bb3648f30a918971f096e60b197b",
-    "size": 1998111,
-    "sizeBytes": 1998111,
+    "sha256": "667a3ebd59fc920dde73e813f3dc743c70495cd073ac1e5d2b00b3037c7f0154",
+    "size": 1995474,
+    "sizeBytes": 1995474,
     "iconUrl": "icons/manga/ja/raw1001.png",
     "sourceIds": [
       "raw1001"
@@ -11352,7 +11352,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "075e3cbda0630c9ef7db061e530e7c0942725f80dbb744e38fcb00ab525699d1dd190aab5ef013e3b25fc2d2c5b752624a0e29272283b9a41ce4a895aa10e507"
+      "signature": "008c1ebf0ff8130386bd5f7f2a7c415c27ca24026acf903f2ab2e1a5223b856add8e0d0090f3974dda0b4daf0cde1f59df443f467e03ad72a607b75250717e0a"
     },
     "sources": [
       {
@@ -11413,7 +11413,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "075e3cbda0630c9ef7db061e530e7c0942725f80dbb744e38fcb00ab525699d1dd190aab5ef013e3b25fc2d2c5b752624a0e29272283b9a41ce4a895aa10e507"
+        "signature": "008c1ebf0ff8130386bd5f7f2a7c415c27ca24026acf903f2ab2e1a5223b856add8e0d0090f3974dda0b4daf0cde1f59df443f467e03ad72a607b75250717e0a"
       },
       "description": "Japanese manga from Raw1001.",
       "author": "Manatan Community",
@@ -11511,9 +11511,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/rawkuma.manatan2",
     "packagePath": "packages/manga/ja/rawkuma.manatan2",
-    "sha256": "764a2b0a70ffd9040febf00e379f4e99fd4277fb29f7670e46cf8529702667ee",
-    "size": 2026373,
-    "sizeBytes": 2026373,
+    "sha256": "afeedc739769c593ef8430179c0a0458ae8cd6c7ffa169b9e98e18765b105db8",
+    "size": 2022535,
+    "sizeBytes": 2022535,
     "iconUrl": "icons/manga/ja/rawkuma.png",
     "sourceIds": [
       "rawkuma"
@@ -11524,7 +11524,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "efb86236795f71f0b668ba2ce988c52d92e6fa9e6d90b31339075721ada9c1bbc6ec2cb45f8f50b2daf8b3740864a3696b6142005865a617d74921c0c67e3a0c"
+      "signature": "dcef024ecd72896c5bc37cc5eb651b78b93fa533278d81617ad3592c1476252d2822336797727699d2552bd6bdd42e6ea4f85c0dc93684a6f839553de55d2505"
     },
     "sources": [
       {
@@ -11583,7 +11583,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "efb86236795f71f0b668ba2ce988c52d92e6fa9e6d90b31339075721ada9c1bbc6ec2cb45f8f50b2daf8b3740864a3696b6142005865a617d74921c0c67e3a0c"
+        "signature": "dcef024ecd72896c5bc37cc5eb651b78b93fa533278d81617ad3592c1476252d2822336797727699d2552bd6bdd42e6ea4f85c0dc93684a6f839553de55d2505"
       },
       "description": "Japanese raw manga from Rawkuma.",
       "author": "Manatan Community",
@@ -11681,9 +11681,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/soraraw.manatan2",
     "packagePath": "packages/manga/ja/soraraw.manatan2",
-    "sha256": "aa8aacb00a85ea8b3eb3e4793f6fd9975052f9db1eeda64920ba2a43b8669580",
-    "size": 1746016,
-    "sizeBytes": 1746016,
+    "sha256": "652affd0ed38b841fca349d8c21f7f99bc7f45854ed8a64182cd691cbb539970",
+    "size": 1746940,
+    "sizeBytes": 1746940,
     "iconUrl": "icons/manga/ja/soraraw.png",
     "sourceIds": [
       "soraraw"
@@ -11694,7 +11694,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "628da94da739d17c1706a7ca0ef699359f42af36233032dc0a67cead112d8bfeae2d88fc906c60f24982844490cd49b24d22563fcd8bd3220eae98c69fb0e004"
+      "signature": "d5ec9eb06ee1b85320205efa8adb2c7ec06f28f349a5225f6f794596874cdc3d7e1c51af486c1c63ffb81aba764918a878690dae1f9571a377dfb9bfb113e80f"
     },
     "sources": [
       {
@@ -11756,7 +11756,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "628da94da739d17c1706a7ca0ef699359f42af36233032dc0a67cead112d8bfeae2d88fc906c60f24982844490cd49b24d22563fcd8bd3220eae98c69fb0e004"
+        "signature": "d5ec9eb06ee1b85320205efa8adb2c7ec06f28f349a5225f6f794596874cdc3d7e1c51af486c1c63ffb81aba764918a878690dae1f9571a377dfb9bfb113e80f"
       },
       "description": "Japanese raw manga from SoraRaw.",
       "author": "Manatan Community",

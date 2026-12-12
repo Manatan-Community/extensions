@@ -17,9 +17,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ar/kolnovel.manatan2",
     "packagePath": "packages/novel/ar/kolnovel.manatan2",
-    "sha256": "584e28a17666c66db32b3b19877e99cb8505b3885cd1e46175aeee6679613f02",
-    "size": 2116681,
-    "sizeBytes": 2116681,
+    "sha256": "57f1e938e75d108aeaccbeea991494dcac4f94cb21070f1189cdbb21ec1e5245",
+    "size": 2114093,
+    "sizeBytes": 2114093,
     "iconUrl": "icons/novel/ar/kolnovel.png",
     "sourceIds": [
       "kolnovel"
@@ -30,7 +30,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "3eedbdda997186318793d415413fd72d5d753f8a50499208a7f080b389f9375fe0c147ab89e7f871f9c51147240bf22b590ef4152a5a23eb5ecafd096c3f2505"
+      "signature": "a7e80615c659c9ea0ae5c8614a71887fded7a4d71c3fa8a786f94a6b86f243181966b027041716dbe38ff90f37f049b1773ed1259a433674d40d01665d887206"
     },
     "sources": [
       {
@@ -91,7 +91,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "3eedbdda997186318793d415413fd72d5d753f8a50499208a7f080b389f9375fe0c147ab89e7f871f9c51147240bf22b590ef4152a5a23eb5ecafd096c3f2505"
+        "signature": "a7e80615c659c9ea0ae5c8614a71887fded7a4d71c3fa8a786f94a6b86f243181966b027041716dbe38ff90f37f049b1773ed1259a433674d40d01665d887206"
       },
       "description": "Arabic web novels from KolNovel. Some chapters require a KolNovel account or subscription.",
       "author": "Manatan Community",
@@ -188,9 +188,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/chrysanthemumgarden.manatan2",
     "packagePath": "packages/novel/en/chrysanthemumgarden.manatan2",
-    "sha256": "fd56ec41fc03598db7716765b8253fbe76d8962aa51a54de90bb906909a4d4ee",
-    "size": 2258994,
-    "sizeBytes": 2258994,
+    "sha256": "d9eca7e78642ce4c8d9fc6fa82ee924d890904063951a9b4fd3a74cc3d272291",
+    "size": 2257470,
+    "sizeBytes": 2257470,
     "iconUrl": "icons/novel/en/chrysanthemumgarden.png",
     "sourceIds": [
       "chrysanthemumgarden"
@@ -201,7 +201,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "c16623736dad3711520bc1d7bc6ffb8267e0b39757ffc212b17b58cc42c700c62ae341be4a0ee4112b4fb8c0b8661c85b732f84e876b6bac529ba43125026200"
+      "signature": "23d587bf37a4bb15f8ea43402cbb6e7b3df7aa12d43377e65f2fc972bb15edf7613be4c652cf14bc7f2694b3854a07fe03dc572a7bc84233998a57cabe9a8d0c"
     },
     "sources": [
       {
@@ -264,7 +264,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "c16623736dad3711520bc1d7bc6ffb8267e0b39757ffc212b17b58cc42c700c62ae341be4a0ee4112b4fb8c0b8661c85b732f84e876b6bac529ba43125026200"
+        "signature": "23d587bf37a4bb15f8ea43402cbb6e7b3df7aa12d43377e65f2fc972bb15edf7613be4c652cf14bc7f2694b3854a07fe03dc572a7bc84233998a57cabe9a8d0c"
       },
       "description": "Browse and read public English chapters from the Chrysanthemum Garden archive.",
       "author": "Manatan Community",
@@ -362,9 +362,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/cyrisia.manatan2",
     "packagePath": "packages/novel/en/cyrisia.manatan2",
-    "sha256": "77067a0052fc947a9d424e53f893fff9e6b8d8523b5f626c9817a524a25ccde5",
-    "size": 2386097,
-    "sizeBytes": 2386097,
+    "sha256": "63e76d8220e5cec4f6d324c0b486614b9adb16616c3b9451bfeda99f29ca75b6",
+    "size": 2384123,
+    "sizeBytes": 2384123,
     "iconUrl": "icons/novel/en/cyrisia.png",
     "sourceIds": [
       "cyrisia"
@@ -375,7 +375,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "2ea655a9e8f2f6ebf626df8c5c091a09b4a66b330dcb64252bb2daa9f15bc17f723bebc4f8d0ba786dab274418a6ab662994ea06176a8e52c9ec4c5e9b70ac0b"
+      "signature": "95ef10b4c49bd66f226365ff9253e4c14cc20f650e9a12f2714e2151daba221c58e5856f0d79716c7d9dd31b3258e5b7d42aae880367c504577151142345f50e"
     },
     "sources": [
       {
@@ -440,7 +440,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "2ea655a9e8f2f6ebf626df8c5c091a09b4a66b330dcb64252bb2daa9f15bc17f723bebc4f8d0ba786dab274418a6ab662994ea06176a8e52c9ec4c5e9b70ac0b"
+        "signature": "95ef10b4c49bd66f226365ff9253e4c14cc20f650e9a12f2714e2151daba221c58e5856f0d79716c7d9dd31b3258e5b7d42aae880367c504577151142345f50e"
       },
       "description": "EPUB series from Cyrisia's public bookshelf.",
       "author": "Manatan Community",
@@ -542,9 +542,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/foxaholic.manatan2",
     "packagePath": "packages/novel/en/foxaholic.manatan2",
-    "sha256": "befc4a85847b9d61e3b7f1c993d10e265a9e12944752c186c942cdb3285c40a1",
-    "size": 2127394,
-    "sizeBytes": 2127394,
+    "sha256": "e5ce369c9ae0bfc369eb830a0179fcb9da8f6a46a8dc5990f8e996eda8b25512",
+    "size": 2125521,
+    "sizeBytes": 2125521,
     "iconUrl": "icons/novel/en/foxaholic.png",
     "sourceIds": [
       "foxaholic"
@@ -555,7 +555,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "fd3b708f48940ac012d40b3234d9518ca72a67beb02649e9dc4d3337ca5dd586cb7030269de7c362414f76a140616b0e179dbd94cc29c77e271b6c654a30210c"
+      "signature": "a87e54504cbc89e6d8e2c524d6a697688a6a4f336197d7d03127cc6213c1a0a61366ed61422ef98ba04e5db6f2c9dd67c3c940bed98718ceb398de47fcd8fa02"
     },
     "sources": [
       {
@@ -616,7 +616,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "fd3b708f48940ac012d40b3234d9518ca72a67beb02649e9dc4d3337ca5dd586cb7030269de7c362414f76a140616b0e179dbd94cc29c77e271b6c654a30210c"
+        "signature": "a87e54504cbc89e6d8e2c524d6a697688a6a4f336197d7d03127cc6213c1a0a61366ed61422ef98ba04e5db6f2c9dd67c3c940bed98718ceb398de47fcd8fa02"
       },
       "description": "English novels from Foxaholic.",
       "author": "Manatan Community",
@@ -715,9 +715,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/fucknovelpia.manatan2",
     "packagePath": "packages/novel/en/fucknovelpia.manatan2",
-    "sha256": "ace7f271845e4438a2e11ece334cef6c0095dce4d7c9ee613b14c1dc4e25f6f3",
-    "size": 2216361,
-    "sizeBytes": 2216361,
+    "sha256": "81c7867ff1b2f243bf4533a4a2062937feb1b61bd4e91978d68e4048279f6703",
+    "size": 2214930,
+    "sizeBytes": 2214930,
     "iconUrl": "icons/novel/en/fucknovelpia.png",
     "sourceIds": [
       "fucknovelpia"
@@ -728,7 +728,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "f4fd532680443881c71d1c591af2a8d906cd23bb1fad862b4e3f206df70909255187f8172eb1722a1aab5bf3244c50abe4a19188e1aff71a1ad60a3ebd09590d"
+      "signature": "94d9dc9b7b5e7bdf935b235516216b4138240606b2144218daead0f238ff3eb95ed5f78ae95b1a71550ede6dcf63ca56c32e9fe44b02d3c88d6de252e89e120d"
     },
     "sources": [
       {
@@ -789,7 +789,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "f4fd532680443881c71d1c591af2a8d906cd23bb1fad862b4e3f206df70909255187f8172eb1722a1aab5bf3244c50abe4a19188e1aff71a1ad60a3ebd09590d"
+        "signature": "94d9dc9b7b5e7bdf935b235516216b4138240606b2144218daead0f238ff3eb95ed5f78ae95b1a71550ede6dcf63ca56c32e9fe44b02d3c88d6de252e89e120d"
       },
       "description": "English translated web novels from FuckNovelpia.",
       "author": "Manatan Community",
@@ -889,9 +889,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/lightnovelworld.manatan2",
     "packagePath": "packages/novel/en/lightnovelworld.manatan2",
-    "sha256": "24ff11867799519a15154632383eee1e420ac6bb328bbc23451f341922a871fb",
-    "size": 610750,
-    "sizeBytes": 610750,
+    "sha256": "f376c87dc5a16e36cf8c99ba9f1cde1965bbab7d00721f096e584ab3bb92f478",
+    "size": 611477,
+    "sizeBytes": 611477,
     "iconUrl": "icons/novel/en/lightnovelworld.png",
     "sourceIds": [
       "lightnovelworld"
@@ -902,7 +902,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "6e5a9f33d17bd2241f22057b14eda817d9b66ad5884e396381e89a651a62cbf79075512b22152c12f5202109c1873f7524dc830dba3976ccd8a170b841c0d00c"
+      "signature": "5ea93b89c1c785475a10f426ab345a4c33bcea4208b7158a8c4ef654b436a984cd6414739e2f73741eb079a268ef42782851680b109888acde2dc24aab02c509"
     },
     "sources": [
       {
@@ -967,7 +967,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "6e5a9f33d17bd2241f22057b14eda817d9b66ad5884e396381e89a651a62cbf79075512b22152c12f5202109c1873f7524dc830dba3976ccd8a170b841c0d00c"
+        "signature": "5ea93b89c1c785475a10f426ab345a4c33bcea4208b7158a8c4ef654b436a984cd6414739e2f73741eb079a268ef42782851680b109888acde2dc24aab02c509"
       },
       "description": "English web novels from Chikari, including catalog filters and public chapter text.",
       "author": "Manatan Community",
@@ -1068,9 +1068,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/lnori.manatan2",
     "packagePath": "packages/novel/en/lnori.manatan2",
-    "sha256": "17281a9bbeefa69eb3d6a08151ce20638a284fe3eb6ccd15047b5b2f2ecf4d97",
-    "size": 2102132,
-    "sizeBytes": 2102132,
+    "sha256": "ef1b2387971b34004851dcc1a45448e7d8659eca7416cada32e05a8b81f765ca",
+    "size": 2098042,
+    "sizeBytes": 2098042,
     "iconUrl": "icons/novel/en/lnori.png",
     "sourceIds": [
       "lnori"
@@ -1081,7 +1081,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "6b9e5ea3989e19ca8b85c3737351b91dd68ad2ff577fc65199e4c1c456ec381b940aec891b1d136825f06bdb6003403185bf780875f9f7beee55ca3ca34bb403"
+      "signature": "8737cc8db92c39d242096bee3596c09a0180784060ce0a71bfc356027a4411b3913f62b4eebe33aa7c38dbcfa495b3161f800aaed16f89a9328c0722813c3a0a"
     },
     "sources": [
       {
@@ -1138,7 +1138,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "6b9e5ea3989e19ca8b85c3737351b91dd68ad2ff577fc65199e4c1c456ec381b940aec891b1d136825f06bdb6003403185bf780875f9f7beee55ca3ca34bb403"
+        "signature": "8737cc8db92c39d242096bee3596c09a0180784060ce0a71bfc356027a4411b3913f62b4eebe33aa7c38dbcfa495b3161f800aaed16f89a9328c0722813c3a0a"
       },
       "description": "English light novels from LNORI.",
       "author": "Manatan Community",
@@ -1232,9 +1232,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/novelarchive.manatan2",
     "packagePath": "packages/novel/en/novelarchive.manatan2",
-    "sha256": "bcd22f059efa2cd1bdeaf927680daa59601c41f9881a229bd059a66bb4bbe523",
-    "size": 576617,
-    "sizeBytes": 576617,
+    "sha256": "48f932d1ee38ce6b3becaa5eb2311aed9539945ad98a8467f46b57e9e2bf7714",
+    "size": 576787,
+    "sizeBytes": 576787,
     "iconUrl": "icons/novel/en/novelarchive.png",
     "sourceIds": [
       "novelarchive"
@@ -1245,7 +1245,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "9be30f101e57d771a3d3941a2925bb5835324e3656f34eefc216aeb92741071a45bc1374cda7f676b65d431f8ba03968c868f4237804b21eced6c15ef5639e06"
+      "signature": "62f10b6a56e6edde8bf82d32509d521e1b1fc01787482dd1fe2b87df2e9bc983559a54af62816e553ee01c48a3e551aa28327e89091e19bb3c848f0c839b3209"
     },
     "sources": [
       {
@@ -1314,7 +1314,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "9be30f101e57d771a3d3941a2925bb5835324e3656f34eefc216aeb92741071a45bc1374cda7f676b65d431f8ba03968c868f4237804b21eced6c15ef5639e06"
+        "signature": "62f10b6a56e6edde8bf82d32509d521e1b1fc01787482dd1fe2b87df2e9bc983559a54af62816e553ee01c48a3e551aa28327e89091e19bb3c848f0c839b3209"
       },
       "description": "English web novels from Novel Archive.",
       "author": "Manatan Community",
@@ -1420,9 +1420,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/novelhall.manatan2",
     "packagePath": "packages/novel/en/novelhall.manatan2",
-    "sha256": "9450d4e244693b0cabafc7e38eb700c21ef03ec8de0f9d6d1f176492c94280b7",
-    "size": 2114974,
-    "sizeBytes": 2114974,
+    "sha256": "bbc312c59521fe9a3a238642597d7257438af437d6b008d93fa76d83fa1119b8",
+    "size": 2111711,
+    "sizeBytes": 2111711,
     "iconUrl": "icons/novel/en/novelhall.png",
     "sourceIds": [
       "novelhall"
@@ -1433,7 +1433,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "1d126db126b663b28e3666c4f54877c1d7de0e49eb0fcb6612526854a322f233cda5a04f049e1647169640b5757857db7c3d95f529c6998576c78335e6917c0b"
+      "signature": "72399250da99c4ed1b049c42c272c8035b658bb754f97c50b3a09529714b3b670e10296fbe2ad2bf12c27a34ba45e5fe091a4e95d727e3e5b4709c5dac15cc0f"
     },
     "sources": [
       {
@@ -1494,7 +1494,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "1d126db126b663b28e3666c4f54877c1d7de0e49eb0fcb6612526854a322f233cda5a04f049e1647169640b5757857db7c3d95f529c6998576c78335e6917c0b"
+        "signature": "72399250da99c4ed1b049c42c272c8035b658bb754f97c50b3a09529714b3b670e10296fbe2ad2bf12c27a34ba45e5fe091a4e95d727e3e5b4709c5dac15cc0f"
       },
       "description": "English novels from NovelHall.",
       "author": "Manatan Community",
@@ -1593,9 +1593,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/novelping.manatan2",
     "packagePath": "packages/novel/en/novelping.manatan2",
-    "sha256": "ca75d37ddd037d0ae35bd96dc1ce03a8123d8b42e6d0a80cfe1463ebc782d195",
-    "size": 2053977,
-    "sizeBytes": 2053977,
+    "sha256": "4f70040b4c87a311ef529dd3f8d8feab0dc61f46e1f7028b2c3482df80e0fad9",
+    "size": 2052093,
+    "sizeBytes": 2052093,
     "iconUrl": "icons/novel/en/novelping.png",
     "sourceIds": [
       "novelping"
@@ -1606,7 +1606,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "2d9f07726b6b780a14136dfe88525b2ad5f9c2a9dc209fcd5a209be66f2c23bb740cb5496d89c0c5534491cd5da5266975e3125f9926b9a2ba0d2cc77139cd08"
+      "signature": "b94a36c0ffdcc02fd8f260cde69a3a6e1639f79636ea939b6ceb5650641e4d4d82a1613f97f64c6c737ff0613085c72d0c831794c9058f4e7215afa03ed7090f"
     },
     "sources": [
       {
@@ -1663,7 +1663,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "2d9f07726b6b780a14136dfe88525b2ad5f9c2a9dc209fcd5a209be66f2c23bb740cb5496d89c0c5534491cd5da5266975e3125f9926b9a2ba0d2cc77139cd08"
+        "signature": "b94a36c0ffdcc02fd8f260cde69a3a6e1639f79636ea939b6ceb5650641e4d4d82a1613f97f64c6c737ff0613085c72d0c831794c9058f4e7215afa03ed7090f"
       },
       "description": "English novels from NovelPing.",
       "author": "Manatan Community",
@@ -1756,9 +1756,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/rainbowreads.manatan2",
     "packagePath": "packages/novel/en/rainbowreads.manatan2",
-    "sha256": "17e6ebc0d39ab5c904ebb126c06f7460e449612a414a6ba90cf962a6d67cc8bc",
-    "size": 2131003,
-    "sizeBytes": 2131003,
+    "sha256": "b0c12974c60b65bb696fcfcbeb73e10a7faf28771d504d244cbf599d2945e821",
+    "size": 2129854,
+    "sizeBytes": 2129854,
     "iconUrl": "icons/novel/en/rainbowreads.png",
     "sourceIds": [
       "rainbowreads"
@@ -1769,7 +1769,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "774e12a42010c88222e1308d7cc6bce3d9222d9d315a0d96a4c53415a142fc4cea7584d835d68f66a7f0767ccc7ba7973f0f9b66ad140a13dabf2306719e1a0e"
+      "signature": "3a4ad6e4035663c9a52bf91bfa4aa6a747f6b7c5336fe39fee44bc0ab42d3c4c62a2a562586034fd52617dc0761080ece6cae4cf26b9c8641f7f9060cdd40706"
     },
     "sources": [
       {
@@ -1826,7 +1826,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "774e12a42010c88222e1308d7cc6bce3d9222d9d315a0d96a4c53415a142fc4cea7584d835d68f66a7f0767ccc7ba7973f0f9b66ad140a13dabf2306719e1a0e"
+        "signature": "3a4ad6e4035663c9a52bf91bfa4aa6a747f6b7c5336fe39fee44bc0ab42d3c4c62a2a562586034fd52617dc0761080ece6cae4cf26b9c8641f7f9060cdd40706"
       },
       "description": "English novels from Rainbow Mushroom's Reads.",
       "author": "Manatan Community",
@@ -1922,9 +1922,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/rainylotus.manatan2",
     "packagePath": "packages/novel/en/rainylotus.manatan2",
-    "sha256": "49fe925cd20056bae4116fd1598dd8d28f1102b663679279d88d64d9bf5bd0cb",
-    "size": 2168167,
-    "sizeBytes": 2168167,
+    "sha256": "21cccfad76671e639e16a131332563172d85f2e8b041847211c29b64aae51892",
+    "size": 2167076,
+    "sizeBytes": 2167076,
     "iconUrl": "icons/novel/en/rainylotus.png",
     "sourceIds": [
       "rainylotus"
@@ -1935,7 +1935,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "32b0bf4e60f4c6c765d75b00801ffc15375097e8929b63727f382adc2487012bc0c18a92d00786e90ceb6feba836a099a94cb696f7470ab214f226faa20be70b"
+      "signature": "69a6e1fa3f488d5dcb65b65739e8be611a2f1e8f433b33cb9ea42a9ac5f28d6f5111f55c4ca3f69b17cc09fd3393b811c82de3b62a981a3373ad4ca9a0374604"
     },
     "sources": [
       {
@@ -1992,7 +1992,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "32b0bf4e60f4c6c765d75b00801ffc15375097e8929b63727f382adc2487012bc0c18a92d00786e90ceb6feba836a099a94cb696f7470ab214f226faa20be70b"
+        "signature": "69a6e1fa3f488d5dcb65b65739e8be611a2f1e8f433b33cb9ea42a9ac5f28d6f5111f55c4ca3f69b17cc09fd3393b811c82de3b62a981a3373ad4ca9a0374604"
       },
       "description": "English novel translations from Rainy Lotus.",
       "author": "Manatan Community",
@@ -2084,9 +2084,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/secondlifetranslations.manatan2",
     "packagePath": "packages/novel/en/secondlifetranslations.manatan2",
-    "sha256": "235b196052f48abd9f29c7c039689935c0366ac60cfa06e5faa79bd59600d089",
-    "size": 2087051,
-    "sizeBytes": 2087051,
+    "sha256": "5ba1d32e9f86f6a7560a799afa1d0252961d6ccd629c4069d03d5e5d26f99b57",
+    "size": 2085862,
+    "sizeBytes": 2085862,
     "iconUrl": "icons/novel/en/secondlifetranslations.png",
     "sourceIds": [
       "secondlifetranslations"
@@ -2097,7 +2097,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "d8cbb40a5eaa73ddccf32c709c079d4faad3a50cdc4b2e5457284f8d99820324301e3bfd3666c14a47cb0ef9e37f2b91d39b2ff16624974a6ae467bd3d334e0a"
+      "signature": "7eb1fb20cdf9a3bdece49eb645e0b63221803d44569233fce12ca131afb529c194557de768bb224c0320bd6c26311ff97e41970830def6bbdaceb5a7f0220a06"
     },
     "sources": [
       {
@@ -2150,7 +2150,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "d8cbb40a5eaa73ddccf32c709c079d4faad3a50cdc4b2e5457284f8d99820324301e3bfd3666c14a47cb0ef9e37f2b91d39b2ff16624974a6ae467bd3d334e0a"
+        "signature": "7eb1fb20cdf9a3bdece49eb645e0b63221803d44569233fce12ca131afb529c194557de768bb224c0320bd6c26311ff97e41970830def6bbdaceb5a7f0220a06"
       },
       "description": "English translations of Chinese and Japanese novels from Second Life Translations, with an original-language filter.",
       "author": "Manatan Community",
@@ -2238,9 +2238,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/shanghaifantasy.manatan2",
     "packagePath": "packages/novel/en/shanghaifantasy.manatan2",
-    "sha256": "14df94f269385d090404ef720a5e415ccd31252a98dbc1bec8fc48c90b0a8215",
-    "size": 2150698,
-    "sizeBytes": 2150698,
+    "sha256": "2317135fbea91060da1c6630ea925ac56a25893723dd9f95dafdfef9ffa86fa8",
+    "size": 2148882,
+    "sizeBytes": 2148882,
     "iconUrl": "icons/novel/en/shanghaifantasy.png",
     "sourceIds": [
       "shanghaifantasy"
@@ -2251,7 +2251,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "dd6d47bf32eedfb205efb9384a0ee3ee8d69793cae1dcd01347442c19327439ef43de1dd7de40df27a6ac9cba68ce41ea8d5f776dfe27a98ae5ac4a6c8d6e405"
+      "signature": "28952631a67d8046c9a3854ae7969f14f5ed9a4a4017e849068b8107cdfc8b2aba9cd81b28dbe3bb8c8555ac5401c8a573da96cbe3e91250bf638d1877aa0407"
     },
     "sources": [
       {
@@ -2308,7 +2308,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "dd6d47bf32eedfb205efb9384a0ee3ee8d69793cae1dcd01347442c19327439ef43de1dd7de40df27a6ac9cba68ce41ea8d5f776dfe27a98ae5ac4a6c8d6e405"
+        "signature": "28952631a67d8046c9a3854ae7969f14f5ed9a4a4017e849068b8107cdfc8b2aba9cd81b28dbe3bb8c8555ac5401c8a573da96cbe3e91250bf638d1877aa0407"
       },
       "description": "English novels from Shanghai Fantasy.",
       "author": "Manatan Community",
@@ -2402,9 +2402,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/starcafe.manatan2",
     "packagePath": "packages/novel/en/starcafe.manatan2",
-    "sha256": "db4bfec858037c733c0c552234637db73b003a2fe541a052bc9a175c738555ea",
-    "size": 1276884,
-    "sizeBytes": 1276884,
+    "sha256": "8584c586a960859c0a579f55dc2aeceb790ed1d94532a23aa6e8b478abb19e59",
+    "size": 1276936,
+    "sizeBytes": 1276936,
     "iconUrl": "icons/novel/en/starcafe.png",
     "sourceIds": [
       "starcafe"
@@ -2415,7 +2415,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "fcf5b8e1ac29b89e108a5f62c4ec0459d89ac25f53682dfd2028e0457c3891b8f74367cee49553a0b41ae7752619c9b63989702e0c999fa2e792f11165100c00"
+      "signature": "a05574fb5c7fecb494f8cdc53094ffd3292b02695f22a3e2a18a55ef9a137eb50fd1be05ac2b7c6ea98e64d0ce1dc3fe5fe84ce75b89d63b37d265ecc1bd0309"
     },
     "sources": [
       {
@@ -2472,7 +2472,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "fcf5b8e1ac29b89e108a5f62c4ec0459d89ac25f53682dfd2028e0457c3891b8f74367cee49553a0b41ae7752619c9b63989702e0c999fa2e792f11165100c00"
+        "signature": "a05574fb5c7fecb494f8cdc53094ffd3292b02695f22a3e2a18a55ef9a137eb50fd1be05ac2b7c6ea98e64d0ce1dc3fe5fe84ce75b89d63b37d265ecc1bd0309"
       },
       "description": "English novels from StarCafe.",
       "author": "Manatan Community",
@@ -2565,9 +2565,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/wtrlab.manatan2",
     "packagePath": "packages/novel/en/wtrlab.manatan2",
-    "sha256": "dd3de4c79cd425cf753fdb1507b7cbd98493b16c914591c301b2d88c3703158a",
-    "size": 2171767,
-    "sizeBytes": 2171767,
+    "sha256": "9a348c05a4b57df722b445822a9fcf97ce0778a64e817086ddd51827776c1fc3",
+    "size": 2166980,
+    "sizeBytes": 2166980,
     "iconUrl": "icons/novel/en/wtrlab.png",
     "sourceIds": [
       "wtr-lab"
@@ -2578,7 +2578,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "69f6ae41b5d9e59cfec68b702cc87c5523e0acc5dd315b7aba0f9a3d1caf771ee16ea8734603e30de51669bcc6c9e9ed42a94934d3cca415fe6f8e9a14dec200"
+      "signature": "f152e27e0a89f8a3a22e45ae2347668060f6c3eb30c31bf8e341037d78178f30a7a22bb3be7175807a3089b495afce58cba6db29cd3ee89cfbead610d9fac30b"
     },
     "sources": [
       {
@@ -2639,7 +2639,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "69f6ae41b5d9e59cfec68b702cc87c5523e0acc5dd315b7aba0f9a3d1caf771ee16ea8734603e30de51669bcc6c9e9ed42a94934d3cca415fe6f8e9a14dec200"
+        "signature": "f152e27e0a89f8a3a22e45ae2347668060f6c3eb30c31bf8e341037d78178f30a7a22bb3be7175807a3089b495afce58cba6db29cd3ee89cfbead610d9fac30b"
       },
       "description": "Translated web novels from WTR-LAB.",
       "author": "Manatan Community",
@@ -2737,9 +2737,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ja/hameln.manatan2",
     "packagePath": "packages/novel/ja/hameln.manatan2",
-    "sha256": "42dcdd4793e4c4430dcb78974440a4d0472623be224da5bee9e1dcda7e60b755",
-    "size": 1296584,
-    "sizeBytes": 1296584,
+    "sha256": "7e0dd49b74e58500254c56c9675ce8f707445eec9ed3e5d0527300ff8b10104a",
+    "size": 1295248,
+    "sizeBytes": 1295248,
     "iconUrl": "icons/novel/ja/hameln.png",
     "sourceIds": [
       "hameln"
@@ -2750,7 +2750,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "c4966d967bbb0819aea6581fc206660123979f7f6717e5ad99d609bd19433a4caf1356d7159cda5152123b07ff1a261043c4badc5e60ac16693814e7fe70f20d"
+      "signature": "bce6c889c2fac1ee7bcaa01f8451596529971cfd06e95f2c187039a724d03374a5d284225e458b6c0762a9f711da1e6be523b16a2dc313762be287a33ea2c900"
     },
     "sources": [
       {
@@ -2806,7 +2806,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "c4966d967bbb0819aea6581fc206660123979f7f6717e5ad99d609bd19433a4caf1356d7159cda5152123b07ff1a261043c4badc5e60ac16693814e7fe70f20d"
+        "signature": "bce6c889c2fac1ee7bcaa01f8451596529971cfd06e95f2c187039a724d03374a5d284225e458b6c0762a9f711da1e6be523b16a2dc313762be287a33ea2c900"
       },
       "description": "Japanese web novels and fan fiction from Hameln, with rankings, search, chapters, and bounded browser challenge recovery.",
       "author": "Manatan Community",
@@ -2900,9 +2900,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ja/kakuyomu.manatan2",
     "packagePath": "packages/novel/ja/kakuyomu.manatan2",
-    "sha256": "603451deb613d72b37080c00604d3983fb870febbd3a32433dd9fb8ee442ca33",
-    "size": 1170791,
-    "sizeBytes": 1170791,
+    "sha256": "dd5317905f3f864bd04cf14cc9c1868bb599037531d383c7a2d46f96975774c7",
+    "size": 1169115,
+    "sizeBytes": 1169115,
     "iconUrl": "icons/novel/ja/kakuyomu.png",
     "sourceIds": [
       "kakuyomu"
@@ -2913,7 +2913,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "b55cfe8bde75a740057d1ba53afd86f3e553019267c621c6dae0b4a0022b21d5a6b6770e12a47dbc9496da94dafee76e901d554a7c7f8f7938667b586c132309"
+      "signature": "a640848f3e76a7acee52d1270b1ad430c4c0ff8a46ea8313694cca7cb88baa4b086b93806017b30260b1041d468b14035763836d7e6973df06e97ab3a2ae7608"
     },
     "sources": [
       {
@@ -2966,7 +2966,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "b55cfe8bde75a740057d1ba53afd86f3e553019267c621c6dae0b4a0022b21d5a6b6770e12a47dbc9496da94dafee76e901d554a7c7f8f7938667b586c132309"
+        "signature": "a640848f3e76a7acee52d1270b1ad430c4c0ff8a46ea8313694cca7cb88baa4b086b93806017b30260b1041d468b14035763836d7e6973df06e97ab3a2ae7608"
       },
       "description": "Japanese web novels from Kakuyomu.",
       "author": "Manatan Community",
@@ -3059,9 +3059,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ja/syosetu.manatan2",
     "packagePath": "packages/novel/ja/syosetu.manatan2",
-    "sha256": "880300e4033bae34a791cb5e717bd6937bbfecf599cfc962f1438bc1f274e2ac",
-    "size": 1221157,
-    "sizeBytes": 1221157,
+    "sha256": "816e5df741b7d6a22cb39e1974982dafbdfc0e9ad919a8580f56842de45f631a",
+    "size": 1219825,
+    "sizeBytes": 1219825,
     "iconUrl": "icons/novel/ja/syosetu.png",
     "sourceIds": [
       "yomou.syosetu"
@@ -3072,7 +3072,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "e643cb89ecc47c7ef18c805ee9dba710feaf29dfadf531795542cdb08ab70bf99d842e5ce0843b1fdeac0b726100da298e8884fce19b5b6b174d2799ece69908"
+      "signature": "7ba15411012a42ecf11a8d0ec3a6ce92affb123ce7e1e5ac09ddf2180266a2b632411f0607dd6738b7755463e230ef731f05070f57685bbb3410945c2d78fa0e"
     },
     "sources": [
       {
@@ -3125,7 +3125,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "e643cb89ecc47c7ef18c805ee9dba710feaf29dfadf531795542cdb08ab70bf99d842e5ce0843b1fdeac0b726100da298e8884fce19b5b6b174d2799ece69908"
+        "signature": "7ba15411012a42ecf11a8d0ec3a6ce92affb123ce7e1e5ac09ddf2180266a2b632411f0607dd6738b7755463e230ef731f05070f57685bbb3410945c2d78fa0e"
       },
       "description": "Japanese web novels from Shosetsuka ni Naro.",
       "author": "Manatan Community",
@@ -3215,9 +3215,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ko/fucknovelpia-raw.manatan2",
     "packagePath": "packages/novel/ko/fucknovelpia-raw.manatan2",
-    "sha256": "e1c547fd95f606cf60f7e0a089448dc85f0615cb8f1363b84a7efefe16c7f13b",
-    "size": 2369170,
-    "sizeBytes": 2369170,
+    "sha256": "dbfda05f8d9c0e34495d239c4abb016007a32e2c91f55fce757697c0ec0c609a",
+    "size": 2367049,
+    "sizeBytes": 2367049,
     "iconUrl": "icons/novel/ko/fucknovelpia-raw.png",
     "sourceIds": [
       "fucknovelpia-raw"
@@ -3228,7 +3228,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "04f0ffb1a588b2f4008444024d82e29e3b8421cab896ffa843287c3f3241d1c711b109cc15f7cedf94e1a54d574ef19a8e90ed82168ead09daa0e6ecf4d4b808"
+      "signature": "e4444d6a64cdead9f01e1321fd064caafc8558f61aea466de7cb9cac0a9029e056b0f86600e4d1c2c44bd6537fa754f88bfc29ef1d765651f09c3964da958f0a"
     },
     "sources": [
       {
@@ -3291,7 +3291,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "04f0ffb1a588b2f4008444024d82e29e3b8421cab896ffa843287c3f3241d1c711b109cc15f7cedf94e1a54d574ef19a8e90ed82168ead09daa0e6ecf4d4b808"
+        "signature": "e4444d6a64cdead9f01e1321fd064caafc8558f61aea466de7cb9cac0a9029e056b0f86600e4d1c2c44bd6537fa754f88bfc29ef1d765651f09c3964da958f0a"
       },
       "description": "Korean original novels from FuckNovelpia RAW with automatic EPUB download and decryption.",
       "author": "Manatan Community",
@@ -3392,9 +3392,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/zh/shuba69.manatan2",
     "packagePath": "packages/novel/zh/shuba69.manatan2",
-    "sha256": "e030a685c633cb09facc53e02a46614eb409994574ac72c6422522707766899c",
-    "size": 2127396,
-    "sizeBytes": 2127396,
+    "sha256": "5580b7561312b64301f207582802502bf102cdfcf2aed8c5d39fb2c5a81c801c",
+    "size": 2123723,
+    "sizeBytes": 2123723,
     "iconUrl": "icons/novel/zh/shuba69.png",
     "sourceIds": [
       "shuba69"
@@ -3405,7 +3405,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "458af5798182d6fa481751d6c1a9ca709780775fe2bf854c5af2a38d064b04175057f83f9daf43d9671ffddb559f802923a8e92acb0d8efe9a470725477fbe06"
+      "signature": "784fecce882e4a029759bcf4a4a81dd1093b0e06afd78f6ffe5beb5fd57ee542b1392af0d18c5047f02f467752f899bd069869e850e8efff134a9a1b7f4b3a0b"
     },
     "sources": [
       {
@@ -3470,7 +3470,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "458af5798182d6fa481751d6c1a9ca709780775fe2bf854c5af2a38d064b04175057f83f9daf43d9671ffddb559f802923a8e92acb0d8efe9a470725477fbe06"
+        "signature": "784fecce882e4a029759bcf4a4a81dd1093b0e06afd78f6ffe5beb5fd57ee542b1392af0d18c5047f02f467752f899bd069869e850e8efff134a9a1b7f4b3a0b"
       },
       "description": "Chinese web novels from 69书吧.",
       "author": "Manatan Community",
@@ -3574,9 +3574,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/zh/shuku52.manatan2",
     "packagePath": "packages/novel/zh/shuku52.manatan2",
-    "sha256": "0c58ee58619107721e82527afdf76b95bbeaea0845413581e12603d3146f7677",
-    "size": 2088377,
-    "sizeBytes": 2088377,
+    "sha256": "91e490d1a9293a724e7787764373f31bc6cf70aa771221050631aa06c2b62c64",
+    "size": 2085210,
+    "sizeBytes": 2085210,
     "iconUrl": "icons/novel/zh/shuku52.png",
     "sourceIds": [
       "shuku52"
@@ -3587,7 +3587,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "e75eef0132fbe0539ad564cecfaa6c51cf01f0e5f0b2a264c0f42feac2fdf0d52ef3b4832c5ecbb11760383791c7b86d7a54333ecc5edde293b92fa67cc5920b"
+      "signature": "abe502cea0ffcbe51992abb4d6fcdefaea1b5ed51dfa4715b6f3523b5c6a21e24102156ecd81ccf22beb74ef119682075b4dc37a5d2d354224722efc431c7c0c"
     },
     "sources": [
       {
@@ -3648,7 +3648,7 @@
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "e75eef0132fbe0539ad564cecfaa6c51cf01f0e5f0b2a264c0f42feac2fdf0d52ef3b4832c5ecbb11760383791c7b86d7a54333ecc5edde293b92fa67cc5920b"
+        "signature": "abe502cea0ffcbe51992abb4d6fcdefaea1b5ed51dfa4715b6f3523b5c6a21e24102156ecd81ccf22beb74ef119682075b4dc37a5d2d354224722efc431c7c0c"
       },
       "description": "Chinese raw novels from 52书库.",
       "author": "Manatan Community",
