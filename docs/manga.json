@@ -10534,9 +10534,9 @@
     "id": "manga3asq",
     "packageId": "manga3asq",
     "name": "3asq",
-    "versionName": "1.0.2",
-    "version": "1.0.2",
-    "versionCode": 3,
+    "versionName": "1.0.3",
+    "version": "1.0.3",
+    "versionCode": 4,
     "contentType": "manga",
     "media": "manga",
     "mediaKind": "manga",
@@ -10546,9 +10546,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ar/manga3asq.manatan2",
     "packagePath": "packages/manga/ar/manga3asq.manatan2",
-    "sha256": "68198e6c410f8be0df42c3cf08f3caf9a6f340abf3388d854c11ad30627de8a4",
-    "size": 1121195,
-    "sizeBytes": 1121195,
+    "sha256": "6e6216f4d1f0e0aa4dfc611eb183887b6b94548e34f9ba40a380ee5c89e97b69",
+    "size": 1125134,
+    "sizeBytes": 1125134,
     "iconUrl": "icons/manga/ar/manga3asq.png",
     "sourceIds": [
       "manga3asq"
@@ -10559,7 +10559,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "6a51f172992761d391de080cabd7e70a5b82dd695cdc3a0fc293e3fb5dcc693056fa3e5a4b48ecee68dea1c4cc41ad1f0360e6e1d8bd5018379be532400f2004"
+      "signature": "5e207e31e2b640388a5f0064d8987da6b9280d6d18e899a61869abb255fda79cebebd863b6c9007d2a90cf1b57e29050106377b74c7f496384aa8d70e3ddee0f"
     },
     "sources": [
       {
@@ -10611,15 +10611,15 @@
       "schemaVersion": 2,
       "id": "manga3asq",
       "name": "3asq",
-      "version": "1.0.2",
-      "versionCode": 3,
+      "version": "1.0.3",
+      "versionCode": 4,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "manga",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "6a51f172992761d391de080cabd7e70a5b82dd695cdc3a0fc293e3fb5dcc693056fa3e5a4b48ecee68dea1c4cc41ad1f0360e6e1d8bd5018379be532400f2004"
+        "signature": "5e207e31e2b640388a5f0064d8987da6b9280d6d18e899a61869abb255fda79cebebd863b6c9007d2a90cf1b57e29050106377b74c7f496384aa8d70e3ddee0f"
       },
       "description": "Arabic manga from Manga Al-3asq with catalog filters and direct chapter pages.",
       "author": "Manatan Community",
@@ -11130,206 +11130,13 @@
   },
   {
     "schemaVersion": 2,
-    "pkgName": "manatan:piccoma",
-    "id": "piccoma",
-    "packageId": "piccoma",
-    "name": "Piccoma",
-    "versionName": "1.0.1",
-    "version": "1.0.1",
-    "versionCode": 2,
-    "contentType": "manga",
-    "media": "manga",
-    "mediaKind": "manga",
-    "lang": "ja",
-    "language": "ja",
-    "contentRating": "adult",
-    "extensionType": "manatan2",
-    "packageUrl": "packages/manga/ja/piccoma.manatan2",
-    "packagePath": "packages/manga/ja/piccoma.manatan2",
-    "sha256": "ed3980d155872fe7546aa962c852c1d0990ac38a272cd0a22aa529a8a9c281b7",
-    "size": 2599231,
-    "sizeBytes": 2599231,
-    "iconUrl": "icons/manga/ja/piccoma.png",
-    "sourceIds": [
-      "piccoma"
-    ],
-    "sourceNames": [
-      "Piccoma"
-    ],
-    "publisher": {
-      "id": "org.manatan.community.extensions",
-      "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "dd52217c8d03b443bb622ef9e101f28b0ed256b1c43012bd0ea0e93dd237c743441cd976c7a874a48e75582335a2afcb77093843e172670db6fb0d22b4a22f00"
-    },
-    "sources": [
-      {
-        "id": "piccoma",
-        "name": "Piccoma",
-        "lang": "ja",
-        "contentType": "manga",
-        "baseUrl": "https://piccoma.com",
-        "contentRating": "adult",
-        "capabilities": {
-          "operations": [],
-          "search": true,
-          "latest": true,
-          "filters": true,
-          "preferences": true,
-          "home": false,
-          "hosterResolution": false,
-          "seasons": false,
-          "urlResolution": true,
-          "chapterPagination": false,
-          "pageProcessing": true,
-          "mediaProcessing": false,
-          "authentication": true,
-          "unmetered": false
-        },
-        "listings": [
-          {
-            "id": "popular",
-            "name": "ランキング"
-          },
-          {
-            "id": "latest",
-            "name": "曜日連載"
-          }
-        ],
-        "urlPatterns": [
-          {
-            "pattern": "https://piccoma.com/web/product/*",
-            "kind": "item"
-          },
-          {
-            "pattern": "https://piccoma.com/web/viewer/*",
-            "kind": "chapter"
-          }
-        ],
-        "tags": [
-          "standalone",
-          "japanese",
-          "smartoon",
-          "japan-only",
-          "free-previews"
-        ]
-      }
-    ],
-    "manifest": {
-      "schemaVersion": 2,
-      "id": "piccoma",
-      "name": "Piccoma",
-      "version": "1.0.1",
-      "versionCode": 2,
-      "apiVersion": 2,
-      "wasm": "extension.wasm",
-      "contentType": "manga",
-      "publisher": {
-        "id": "org.manatan.community.extensions",
-        "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "dd52217c8d03b443bb622ef9e101f28b0ed256b1c43012bd0ea0e93dd237c743441cd976c7a874a48e75582335a2afcb77093843e172670db6fb0d22b4a22f00"
-      },
-      "description": "Japanese manga and SMARTOON from Piccoma. Product and reader access requires a network in Japan. Purchases and wait-free claims must be completed on Piccoma.",
-      "author": "Manatan Community",
-      "homepage": "https://piccoma.com/web/",
-      "repository": "https://github.com/Manatan-Community/extensions-source",
-      "license": "Apache-2.0",
-      "icon": "assets/icon.png",
-      "minimumManatanVersion": null,
-      "permissions": {
-        "network": {
-          "allow": [
-            "https://piccoma.com",
-            "https://piccoma.kakaocdn.net"
-          ]
-        },
-        "webview": true,
-        "cookies": true,
-        "storage": false,
-        "assets": false,
-        "javascript": false,
-        "services": []
-      },
-      "assets": [
-        {
-          "path": "assets/icon.png",
-          "mimeType": "image/png",
-          "sha256": "5fc3411ef516e7271e70265c5bd1e593bcc1a566b968f0a1c20df78e62fcde2b"
-        },
-        {
-          "path": "assets/LICENSE.txt",
-          "mimeType": "text/plain",
-          "sha256": "898da471e55d89360eed0a4eda336c20548a87d70b132817b2e9762be89dcb8d"
-        },
-        {
-          "path": "assets/NOTICE.txt",
-          "mimeType": "text/plain",
-          "sha256": "7e1c1ec0ad99554c2155bad854219ffc6b923c7d5197f8684ffc46d74173d84e"
-        }
-      ],
-      "sources": [
-        {
-          "id": "piccoma",
-          "name": "Piccoma",
-          "lang": "ja",
-          "contentType": "manga",
-          "baseUrl": "https://piccoma.com",
-          "contentRating": "adult",
-          "capabilities": {
-            "operations": [],
-            "search": true,
-            "latest": true,
-            "filters": true,
-            "preferences": true,
-            "home": false,
-            "hosterResolution": false,
-            "seasons": false,
-            "urlResolution": true,
-            "chapterPagination": false,
-            "pageProcessing": true,
-            "mediaProcessing": false,
-            "authentication": true,
-            "unmetered": false
-          },
-          "listings": [
-            {
-              "id": "popular",
-              "name": "ランキング"
-            },
-            {
-              "id": "latest",
-              "name": "曜日連載"
-            }
-          ],
-          "urlPatterns": [
-            {
-              "pattern": "https://piccoma.com/web/product/*",
-              "kind": "item"
-            },
-            {
-              "pattern": "https://piccoma.com/web/viewer/*",
-              "kind": "chapter"
-            }
-          ],
-          "tags": [
-            "standalone",
-            "japanese",
-            "smartoon",
-            "japan-only",
-            "free-previews"
-          ]
-        }
-      ]
-    }
-  },
-  {
-    "schemaVersion": 2,
     "pkgName": "manatan:raw1001",
     "id": "raw1001",
     "packageId": "raw1001",
     "name": "Raw1001",
-    "versionName": "1.0.3",
-    "version": "1.0.3",
-    "versionCode": 4,
+    "versionName": "1.0.4",
+    "version": "1.0.4",
+    "versionCode": 5,
     "contentType": "manga",
     "media": "manga",
     "mediaKind": "manga",
@@ -11339,9 +11146,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/raw1001.manatan2",
     "packagePath": "packages/manga/ja/raw1001.manatan2",
-    "sha256": "667a3ebd59fc920dde73e813f3dc743c70495cd073ac1e5d2b00b3037c7f0154",
-    "size": 1995474,
-    "sizeBytes": 1995474,
+    "sha256": "4aeb0f85ddab4bfd9f6578ceab0df91a5a274ad095a6330203fa042508e2a6e1",
+    "size": 1995479,
+    "sizeBytes": 1995479,
     "iconUrl": "icons/manga/ja/raw1001.png",
     "sourceIds": [
       "raw1001"
@@ -11352,7 +11159,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "008c1ebf0ff8130386bd5f7f2a7c415c27ca24026acf903f2ab2e1a5223b856add8e0d0090f3974dda0b4daf0cde1f59df443f467e03ad72a607b75250717e0a"
+      "signature": "56fb2d1ca485d481e90dc68bf7902b68c73ad336f7c5af9cc8fa5a18abfa8212376bfdf21b62c8cad6af3d3b3192a6cec5e5372c812a35b50448ff6edd04e90d"
     },
     "sources": [
       {
@@ -11405,15 +11212,15 @@
       "schemaVersion": 2,
       "id": "raw1001",
       "name": "Raw1001",
-      "version": "1.0.3",
-      "versionCode": 4,
+      "version": "1.0.4",
+      "versionCode": 5,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "manga",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "008c1ebf0ff8130386bd5f7f2a7c415c27ca24026acf903f2ab2e1a5223b856add8e0d0090f3974dda0b4daf0cde1f59df443f467e03ad72a607b75250717e0a"
+        "signature": "56fb2d1ca485d481e90dc68bf7902b68c73ad336f7c5af9cc8fa5a18abfa8212376bfdf21b62c8cad6af3d3b3192a6cec5e5372c812a35b50448ff6edd04e90d"
       },
       "description": "Japanese manga from Raw1001.",
       "author": "Manatan Community",
@@ -11427,6 +11234,7 @@
           "allow": [
             "https://raw1001.net",
             "https://sg.cdnkk.top",
+            "https://cdn.cdnkk.top",
             "https://mgraw1111.wordpress.com"
           ]
         },
@@ -11499,9 +11307,9 @@
     "id": "rawkuma",
     "packageId": "rawkuma",
     "name": "Rawkuma",
-    "versionName": "1.0.7",
-    "version": "1.0.7",
-    "versionCode": 8,
+    "versionName": "1.0.8",
+    "version": "1.0.8",
+    "versionCode": 9,
     "contentType": "manga",
     "media": "manga",
     "mediaKind": "manga",
@@ -11511,9 +11319,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/rawkuma.manatan2",
     "packagePath": "packages/manga/ja/rawkuma.manatan2",
-    "sha256": "afeedc739769c593ef8430179c0a0458ae8cd6c7ffa169b9e98e18765b105db8",
-    "size": 2022535,
-    "sizeBytes": 2022535,
+    "sha256": "c4814737f654be68f3a02de28b14db5060d74ad8bd63c8524a93a26fa44e7633",
+    "size": 2044130,
+    "sizeBytes": 2044130,
     "iconUrl": "icons/manga/ja/rawkuma.png",
     "sourceIds": [
       "rawkuma"
@@ -11524,7 +11332,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "dcef024ecd72896c5bc37cc5eb651b78b93fa533278d81617ad3592c1476252d2822336797727699d2552bd6bdd42e6ea4f85c0dc93684a6f839553de55d2505"
+      "signature": "bac4820f6c0effe41afd9edaee6e39f8abcb3e2d90ec4b7fdbf42e52672d31c9dadceacb4ef5fcca30f28b9d08ef1799377245b6d59a11ff47c4501b7845f200"
     },
     "sources": [
       {
@@ -11575,15 +11383,15 @@
       "schemaVersion": 2,
       "id": "rawkuma",
       "name": "Rawkuma",
-      "version": "1.0.7",
-      "versionCode": 8,
+      "version": "1.0.8",
+      "versionCode": 9,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "manga",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "dcef024ecd72896c5bc37cc5eb651b78b93fa533278d81617ad3592c1476252d2822336797727699d2552bd6bdd42e6ea4f85c0dc93684a6f839553de55d2505"
+        "signature": "bac4820f6c0effe41afd9edaee6e39f8abcb3e2d90ec4b7fdbf42e52672d31c9dadceacb4ef5fcca30f28b9d08ef1799377245b6d59a11ff47c4501b7845f200"
       },
       "description": "Japanese raw manga from Rawkuma.",
       "author": "Manatan Community",
@@ -11607,7 +11415,9 @@
         "storage": false,
         "assets": false,
         "javascript": false,
-        "services": []
+        "services": [
+          "html.select.v1"
+        ]
       },
       "assets": [
         {
