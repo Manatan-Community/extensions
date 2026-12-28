@@ -2116,6 +2116,168 @@
   },
   {
     "schemaVersion": 2,
+    "pkgName": "manatan:bunkobon",
+    "id": "bunkobon",
+    "packageId": "bunkobon",
+    "name": "Bunkobon",
+    "versionName": "1.0.0",
+    "version": "1.0.0",
+    "versionCode": 1,
+    "contentType": "novel",
+    "media": "novel",
+    "mediaKind": "novel",
+    "lang": "en",
+    "language": "en",
+    "contentRating": "suggestive",
+    "extensionType": "manatan2",
+    "packageUrl": "packages/novel/en/bunkobon.manatan2",
+    "packagePath": "packages/novel/en/bunkobon.manatan2",
+    "sha256": "aa2974ce8f11c0dc91d14718da853231904c5ff8af125d20f2e46cd090cba200",
+    "size": 1288428,
+    "sizeBytes": 1288428,
+    "iconUrl": "icons/novel/en/bunkobon.png",
+    "sourceIds": [
+      "bunkobon"
+    ],
+    "sourceNames": [
+      "Bunkobon"
+    ],
+    "publisher": {
+      "id": "org.manatan.community.extensions",
+      "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
+      "signature": "0ee4cb01e7fcc7b0daf1bf970375181ef64ea377f8ada708e0fca149bb63d6b5e7e5523c669e097b214dbecb78b51ee04b1f500db991f4489c4abadd64f94e0f"
+    },
+    "sources": [
+      {
+        "id": "bunkobon",
+        "name": "Bunkobon",
+        "lang": "en",
+        "contentType": "novel",
+        "baseUrl": "https://bunkobon.moe",
+        "contentRating": "suggestive",
+        "capabilities": {
+          "operations": [],
+          "search": true,
+          "latest": true,
+          "filters": false,
+          "preferences": false,
+          "home": false,
+          "hosterResolution": false,
+          "seasons": false,
+          "urlResolution": true,
+          "chapterPagination": false,
+          "pageProcessing": false,
+          "mediaProcessing": false,
+          "authentication": false,
+          "unmetered": false
+        },
+        "listings": [
+          {
+            "id": "popular",
+            "name": "Popular"
+          },
+          {
+            "id": "latest",
+            "name": "Latest"
+          }
+        ],
+        "urlPatterns": [
+          {
+            "pattern": "https://bunkobon.moe/series/*",
+            "kind": "item"
+          }
+        ],
+        "tags": []
+      }
+    ],
+    "manifest": {
+      "schemaVersion": 2,
+      "id": "bunkobon",
+      "name": "Bunkobon",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 2,
+      "wasm": "extension.wasm",
+      "contentType": "novel",
+      "publisher": {
+        "id": "org.manatan.community.extensions",
+        "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
+        "signature": "0ee4cb01e7fcc7b0daf1bf970375181ef64ea377f8ada708e0fca149bb63d6b5e7e5523c669e097b214dbecb78b51ee04b1f500db991f4489c4abadd64f94e0f"
+      },
+      "description": "English novels from Bunkobon.",
+      "author": "Manatan Community",
+      "homepage": "https://bunkobon.moe",
+      "repository": "https://github.com/Manatan-Community/extensions-source",
+      "license": "Apache-2.0",
+      "icon": "assets/icon.png",
+      "minimumManatanVersion": null,
+      "permissions": {
+        "network": {
+          "allow": [
+            "https://bunkobon.moe"
+          ]
+        },
+        "webview": false,
+        "cookies": false,
+        "storage": false,
+        "assets": false,
+        "javascript": false,
+        "services": []
+      },
+      "assets": [
+        {
+          "path": "assets/icon.png",
+          "mimeType": "image/png",
+          "sha256": "38cee85e6b3ce1a893bb9d9669a4bc276d3a66bc67c69a295bad12efd9aa740f"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bunkobon",
+          "name": "Bunkobon",
+          "lang": "en",
+          "contentType": "novel",
+          "baseUrl": "https://bunkobon.moe",
+          "contentRating": "suggestive",
+          "capabilities": {
+            "operations": [],
+            "search": true,
+            "latest": true,
+            "filters": false,
+            "preferences": false,
+            "home": false,
+            "hosterResolution": false,
+            "seasons": false,
+            "urlResolution": true,
+            "chapterPagination": false,
+            "pageProcessing": false,
+            "mediaProcessing": false,
+            "authentication": false,
+            "unmetered": false
+          },
+          "listings": [
+            {
+              "id": "popular",
+              "name": "Popular"
+            },
+            {
+              "id": "latest",
+              "name": "Latest"
+            }
+          ],
+          "urlPatterns": [
+            {
+              "pattern": "https://bunkobon.moe/series/*",
+              "kind": "item"
+            }
+          ],
+          "tags": []
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": 2,
     "pkgName": "manatan:lightnovelworld",
     "id": "lightnovelworld",
     "packageId": "lightnovelworld",
