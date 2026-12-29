@@ -5,9 +5,9 @@
     "id": "bunkobon",
     "packageId": "bunkobon",
     "name": "Bunkobon",
-    "versionName": "1.1.0",
-    "version": "1.1.0",
-    "versionCode": 2,
+    "versionName": "1.1.1",
+    "version": "1.1.1",
+    "versionCode": 3,
     "contentType": "novel",
     "media": "novel",
     "mediaKind": "novel",
@@ -17,9 +17,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/all/bunkobon.manatan2",
     "packagePath": "packages/novel/all/bunkobon.manatan2",
-    "sha256": "32361cc74098828275388abf402ff9a5557be041ffdc58f3516f248301e6e135",
-    "size": 1290407,
-    "sizeBytes": 1290407,
+    "sha256": "29bec0ccfe23963abb2ae8dfaef3592e0aff97d3272dcab89c2ebcd647aaf9bc",
+    "size": 1293032,
+    "sizeBytes": 1293032,
     "iconUrl": "icons/novel/all/bunkobon.png",
     "sourceIds": [
       "bunkobon",
@@ -32,7 +32,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "9a93662752d8b3f5f5fa09a0b2903d5fcd71b8b3d8c29e792c6a9a5a41d17123012d219b686fbd66b5bd9fa93ca111d9e49c78d768fcc5bbe3fb6ccd96fb0d07"
+      "signature": "293bfeaba749e2135360cace1adb6996e14379df31317db5fc695cf95ee5082bd7472e4ae30c2fe6d8bb517eaec4c84010026e73fc2327e2398f4f77e53ad401"
     },
     "sources": [
       {
@@ -122,15 +122,15 @@
       "schemaVersion": 2,
       "id": "bunkobon",
       "name": "Bunkobon",
-      "version": "1.1.0",
-      "versionCode": 2,
+      "version": "1.1.1",
+      "versionCode": 3,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "novel",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "9a93662752d8b3f5f5fa09a0b2903d5fcd71b8b3d8c29e792c6a9a5a41d17123012d219b686fbd66b5bd9fa93ca111d9e49c78d768fcc5bbe3fb6ccd96fb0d07"
+        "signature": "293bfeaba749e2135360cace1adb6996e14379df31317db5fc695cf95ee5082bd7472e4ae30c2fe6d8bb517eaec4c84010026e73fc2327e2398f4f77e53ad401"
       },
       "description": "English and Japanese novels from Bunkobon.",
       "author": "Manatan Community",
@@ -251,9 +251,9 @@
     "id": "kolnovel",
     "packageId": "kolnovel",
     "name": "KolNovel",
-    "versionName": "1.0.2",
-    "version": "1.0.2",
-    "versionCode": 3,
+    "versionName": "1.0.3",
+    "version": "1.0.3",
+    "versionCode": 4,
     "contentType": "novel",
     "media": "novel",
     "mediaKind": "novel",
@@ -263,9 +263,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ar/kolnovel.manatan2",
     "packagePath": "packages/novel/ar/kolnovel.manatan2",
-    "sha256": "57f1e938e75d108aeaccbeea991494dcac4f94cb21070f1189cdbb21ec1e5245",
-    "size": 2114093,
-    "sizeBytes": 2114093,
+    "sha256": "58c7d10a776a9e076aa337a64295c5f614e8ffd15a332e2bfbcaa310adc1e0b5",
+    "size": 2114225,
+    "sizeBytes": 2114225,
     "iconUrl": "icons/novel/ar/kolnovel.png",
     "sourceIds": [
       "kolnovel"
@@ -276,7 +276,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "a7e80615c659c9ea0ae5c8614a71887fded7a4d71c3fa8a786f94a6b86f243181966b027041716dbe38ff90f37f049b1773ed1259a433674d40d01665d887206"
+      "signature": "3fc84ba6433b58a9c2da117db00e688c6538697a5d30891f3ff8b45b2eee0b64a964d4723dd23f76e47706520009cac486b2319c929b29c8cb7b35e979e03a03"
     },
     "sources": [
       {
@@ -329,15 +329,15 @@
       "schemaVersion": 2,
       "id": "kolnovel",
       "name": "KolNovel",
-      "version": "1.0.2",
-      "versionCode": 3,
+      "version": "1.0.3",
+      "versionCode": 4,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "novel",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "a7e80615c659c9ea0ae5c8614a71887fded7a4d71c3fa8a786f94a6b86f243181966b027041716dbe38ff90f37f049b1773ed1259a433674d40d01665d887206"
+        "signature": "3fc84ba6433b58a9c2da117db00e688c6538697a5d30891f3ff8b45b2eee0b64a964d4723dd23f76e47706520009cac486b2319c929b29c8cb7b35e979e03a03"
       },
       "description": "Arabic web novels from KolNovel. Some chapters require a KolNovel account or subscription.",
       "author": "Manatan Community",
@@ -1289,9 +1289,9 @@
     "id": "fucknovelpia",
     "packageId": "fucknovelpia",
     "name": "FuckNovelpia",
-    "versionName": "1.0.4",
-    "version": "1.0.4",
-    "versionCode": 5,
+    "versionName": "1.0.5",
+    "version": "1.0.5",
+    "versionCode": 6,
     "contentType": "novel",
     "media": "novel",
     "mediaKind": "novel",
@@ -1301,9 +1301,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/fucknovelpia.manatan2",
     "packagePath": "packages/novel/en/fucknovelpia.manatan2",
-    "sha256": "81c7867ff1b2f243bf4533a4a2062937feb1b61bd4e91978d68e4048279f6703",
-    "size": 2214930,
-    "sizeBytes": 2214930,
+    "sha256": "5b18aa7ad5d7e628ad76d60d6c3e3121e281f816cf681fe5eef1767838d78725",
+    "size": 2215947,
+    "sizeBytes": 2215947,
     "iconUrl": "icons/novel/en/fucknovelpia.png",
     "sourceIds": [
       "fucknovelpia"
@@ -1314,7 +1314,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "94d9dc9b7b5e7bdf935b235516216b4138240606b2144218daead0f238ff3eb95ed5f78ae95b1a71550ede6dcf63ca56c32e9fe44b02d3c88d6de252e89e120d"
+      "signature": "f7d922a0b8d6556c2692f486abe3c8c5ec88129f3498dd16998b0f029d2b409fac12c9ba8f0667b93964147a8f58932c3dd90a5394fb840c9e29436b4e36490b"
     },
     "sources": [
       {
@@ -1367,15 +1367,15 @@
       "schemaVersion": 2,
       "id": "fucknovelpia",
       "name": "FuckNovelpia",
-      "version": "1.0.4",
-      "versionCode": 5,
+      "version": "1.0.5",
+      "versionCode": 6,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "novel",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "94d9dc9b7b5e7bdf935b235516216b4138240606b2144218daead0f238ff3eb95ed5f78ae95b1a71550ede6dcf63ca56c32e9fe44b02d3c88d6de252e89e120d"
+        "signature": "f7d922a0b8d6556c2692f486abe3c8c5ec88129f3498dd16998b0f029d2b409fac12c9ba8f0667b93964147a8f58932c3dd90a5394fb840c9e29436b4e36490b"
       },
       "description": "English translated web novels from FuckNovelpia.",
       "author": "Manatan Community",
@@ -1391,7 +1391,8 @@
             "https://*.challenges.cloudflare.com",
             "https://fucknovelpia.com",
             "https://img.kfcok.net",
-            "https://*.kfcok.net"
+            "https://*.kfcok.net",
+            "https://*.r2.cloudflarestorage.com"
           ]
         },
         "webview": true,
@@ -1994,9 +1995,9 @@
     "id": "novelhall",
     "packageId": "novelhall",
     "name": "NovelHall",
-    "versionName": "1.0.2",
-    "version": "1.0.2",
-    "versionCode": 3,
+    "versionName": "1.0.3",
+    "version": "1.0.3",
+    "versionCode": 4,
     "contentType": "novel",
     "media": "novel",
     "mediaKind": "novel",
@@ -2006,9 +2007,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/novelhall.manatan2",
     "packagePath": "packages/novel/en/novelhall.manatan2",
-    "sha256": "bbc312c59521fe9a3a238642597d7257438af437d6b008d93fa76d83fa1119b8",
-    "size": 2111711,
-    "sizeBytes": 2111711,
+    "sha256": "2f279c543b6166c9d5b2fff989698530ffc92d58cb1b66c30252a7ed7a8e4095",
+    "size": 2114495,
+    "sizeBytes": 2114495,
     "iconUrl": "icons/novel/en/novelhall.png",
     "sourceIds": [
       "novelhall"
@@ -2019,7 +2020,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "72399250da99c4ed1b049c42c272c8035b658bb754f97c50b3a09529714b3b670e10296fbe2ad2bf12c27a34ba45e5fe091a4e95d727e3e5b4709c5dac15cc0f"
+      "signature": "27bd15366c8937259f4db4defa1c47328769d221e53f043d89b60d33080ab6c0e01b88f56b506ca674998923e9005bf129fa68ec42751881c386a0228007040f"
     },
     "sources": [
       {
@@ -2072,15 +2073,15 @@
       "schemaVersion": 2,
       "id": "novelhall",
       "name": "NovelHall",
-      "version": "1.0.2",
-      "versionCode": 3,
+      "version": "1.0.3",
+      "versionCode": 4,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "novel",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "72399250da99c4ed1b049c42c272c8035b658bb754f97c50b3a09529714b3b670e10296fbe2ad2bf12c27a34ba45e5fe091a4e95d727e3e5b4709c5dac15cc0f"
+        "signature": "27bd15366c8937259f4db4defa1c47328769d221e53f043d89b60d33080ab6c0e01b88f56b506ca674998923e9005bf129fa68ec42751881c386a0228007040f"
       },
       "description": "English novels from NovelHall.",
       "author": "Manatan Community",
@@ -2985,9 +2986,9 @@
     "id": "shanghaifantasy",
     "packageId": "shanghaifantasy",
     "name": "Shanghai Fantasy",
-    "versionName": "1.0.4",
-    "version": "1.0.4",
-    "versionCode": 5,
+    "versionName": "1.0.5",
+    "version": "1.0.5",
+    "versionCode": 6,
     "contentType": "novel",
     "media": "novel",
     "mediaKind": "novel",
@@ -2997,9 +2998,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/en/shanghaifantasy.manatan2",
     "packagePath": "packages/novel/en/shanghaifantasy.manatan2",
-    "sha256": "2317135fbea91060da1c6630ea925ac56a25893723dd9f95dafdfef9ffa86fa8",
-    "size": 2148882,
-    "sizeBytes": 2148882,
+    "sha256": "df728fbb92128782e3098e0a4093c656807d7aa54eea7bbbcc4674646db5141c",
+    "size": 2148949,
+    "sizeBytes": 2148949,
     "iconUrl": "icons/novel/en/shanghaifantasy.png",
     "sourceIds": [
       "shanghaifantasy"
@@ -3010,7 +3011,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "28952631a67d8046c9a3854ae7969f14f5ed9a4a4017e849068b8107cdfc8b2aba9cd81b28dbe3bb8c8555ac5401c8a573da96cbe3e91250bf638d1877aa0407"
+      "signature": "5c694d862fa58d0e4535e5111c453b1dba9c1146d2e54e784c44b3724ef13d720c304aa53d0ebb1c1f488d5427b61c562116ca366f580d1571f979da342ccb02"
     },
     "sources": [
       {
@@ -3059,15 +3060,15 @@
       "schemaVersion": 2,
       "id": "shanghaifantasy",
       "name": "Shanghai Fantasy",
-      "version": "1.0.4",
-      "versionCode": 5,
+      "version": "1.0.5",
+      "versionCode": 6,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "novel",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "28952631a67d8046c9a3854ae7969f14f5ed9a4a4017e849068b8107cdfc8b2aba9cd81b28dbe3bb8c8555ac5401c8a573da96cbe3e91250bf638d1877aa0407"
+        "signature": "5c694d862fa58d0e4535e5111c453b1dba9c1146d2e54e784c44b3724ef13d720c304aa53d0ebb1c1f488d5427b61c562116ca366f580d1571f979da342ccb02"
       },
       "description": "English novels from Shanghai Fantasy.",
       "author": "Manatan Community",
@@ -3962,9 +3963,9 @@
     "id": "fucknovelpia-raw",
     "packageId": "fucknovelpia-raw",
     "name": "FuckNovelpia RAW",
-    "versionName": "1.2.3",
-    "version": "1.2.3",
-    "versionCode": 6,
+    "versionName": "1.2.4",
+    "version": "1.2.4",
+    "versionCode": 7,
     "contentType": "novel",
     "media": "novel",
     "mediaKind": "novel",
@@ -3974,9 +3975,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/novel/ko/fucknovelpia-raw.manatan2",
     "packagePath": "packages/novel/ko/fucknovelpia-raw.manatan2",
-    "sha256": "dbfda05f8d9c0e34495d239c4abb016007a32e2c91f55fce757697c0ec0c609a",
-    "size": 2367049,
-    "sizeBytes": 2367049,
+    "sha256": "06b8efa6a870b99817c669d6619b85413ff15618f007861d37a4f0f6c1635cb8",
+    "size": 2364981,
+    "sizeBytes": 2364981,
     "iconUrl": "icons/novel/ko/fucknovelpia-raw.png",
     "sourceIds": [
       "fucknovelpia-raw"
@@ -3987,7 +3988,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "e4444d6a64cdead9f01e1321fd064caafc8558f61aea466de7cb9cac0a9029e056b0f86600e4d1c2c44bd6537fa754f88bfc29ef1d765651f09c3964da958f0a"
+      "signature": "cf798da7b842b743875ce79a461191d38ba052267291244eeb18c59a770463e98016fff7c9be4a3ec2a5942a358dd7931d9a89b93ccfb23dfa5ec94b1a338a01"
     },
     "sources": [
       {
@@ -4042,15 +4043,15 @@
       "schemaVersion": 2,
       "id": "fucknovelpia-raw",
       "name": "FuckNovelpia RAW",
-      "version": "1.2.3",
-      "versionCode": 6,
+      "version": "1.2.4",
+      "versionCode": 7,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "novel",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "e4444d6a64cdead9f01e1321fd064caafc8558f61aea466de7cb9cac0a9029e056b0f86600e4d1c2c44bd6537fa754f88bfc29ef1d765651f09c3964da958f0a"
+        "signature": "cf798da7b842b743875ce79a461191d38ba052267291244eeb18c59a770463e98016fff7c9be4a3ec2a5942a358dd7931d9a89b93ccfb23dfa5ec94b1a338a01"
       },
       "description": "Korean original novels from FuckNovelpia RAW with automatic EPUB download and decryption.",
       "author": "Manatan Community",

@@ -9827,9 +9827,9 @@
     "id": "mangafire",
     "packageId": "mangafire",
     "name": "MangaFire",
-    "versionName": "1.3.2",
-    "version": "1.3.2",
-    "versionCode": 9,
+    "versionName": "1.3.3",
+    "version": "1.3.3",
+    "versionCode": 10,
     "contentType": "manga",
     "media": "manga",
     "mediaKind": "manga",
@@ -9839,9 +9839,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/all/mangafire.manatan2",
     "packagePath": "packages/manga/all/mangafire.manatan2",
-    "sha256": "d839f6dab7a11a101527abdacb7dd4fdbf1fe2b4245905009de2e8f3cd868d04",
-    "size": 2069415,
-    "sizeBytes": 2069415,
+    "sha256": "f50427b65b7cebf9e105e6ebf114d5d32210d69b8ba832950c5944daa9326a5c",
+    "size": 2109581,
+    "sizeBytes": 2109581,
     "iconUrl": "icons/manga/all/mangafire.png",
     "sourceIds": [
       "mangafire",
@@ -9864,7 +9864,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "9a667134e6a8cc446d89f26511a9d2ab7f2d312c7be80b767b9d5a99385feae7acbf5b1745ebbb463c863482476e01958afb842fbf51a87af6705d0b73f3fb0c"
+      "signature": "90cb960a360419bf2cfe0aa1cecd20aeeaef2faee4404df1fe9b631c1c9f05ed208c49a96f5c346b74e16dd206faed491b657e0dbe4fdf60e7069fbeec03e50f"
     },
     "sources": [
       {
@@ -10173,15 +10173,15 @@
       "schemaVersion": 2,
       "id": "mangafire",
       "name": "MangaFire",
-      "version": "1.3.2",
-      "versionCode": 9,
+      "version": "1.3.3",
+      "versionCode": 10,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "manga",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "9a667134e6a8cc446d89f26511a9d2ab7f2d312c7be80b767b9d5a99385feae7acbf5b1745ebbb463c863482476e01958afb842fbf51a87af6705d0b73f3fb0c"
+        "signature": "90cb960a360419bf2cfe0aa1cecd20aeeaef2faee4404df1fe9b631c1c9f05ed208c49a96f5c346b74e16dd206faed491b657e0dbe4fdf60e7069fbeec03e50f"
       },
       "description": "MangaFire language-specific sources with Mihon-aligned filters, volume and duplicate-release preferences, corrected chapter numbering, bounded captcha recovery, and fail-closed content filtering.",
       "author": "Manatan Community",
@@ -10197,6 +10197,7 @@
             "https://challenges.cloudflare.com",
             "https://*.challenges.cloudflare.com",
             "https://docs.opencv.org",
+            "https://s.mfcdn.nl",
             "https://static.mfcdn.nl",
             "https://k99.mfcdn1.xyz",
             "https://k99.mfcdn2.xyz",
@@ -11307,9 +11308,9 @@
     "id": "rawkuma",
     "packageId": "rawkuma",
     "name": "Rawkuma",
-    "versionName": "1.0.8",
-    "version": "1.0.8",
-    "versionCode": 9,
+    "versionName": "1.0.9",
+    "version": "1.0.9",
+    "versionCode": 10,
     "contentType": "manga",
     "media": "manga",
     "mediaKind": "manga",
@@ -11319,9 +11320,9 @@
     "extensionType": "manatan2",
     "packageUrl": "packages/manga/ja/rawkuma.manatan2",
     "packagePath": "packages/manga/ja/rawkuma.manatan2",
-    "sha256": "c4814737f654be68f3a02de28b14db5060d74ad8bd63c8524a93a26fa44e7633",
-    "size": 2044130,
-    "sizeBytes": 2044130,
+    "sha256": "03b9b0d1c084664124b8237d5ad0396b2f43445c1efda1b59e3c2aed004a1913",
+    "size": 1943126,
+    "sizeBytes": 1943126,
     "iconUrl": "icons/manga/ja/rawkuma.png",
     "sourceIds": [
       "rawkuma"
@@ -11332,7 +11333,7 @@
     "publisher": {
       "id": "org.manatan.community.extensions",
       "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-      "signature": "bac4820f6c0effe41afd9edaee6e39f8abcb3e2d90ec4b7fdbf42e52672d31c9dadceacb4ef5fcca30f28b9d08ef1799377245b6d59a11ff47c4501b7845f200"
+      "signature": "f2de45c47e3ea0cf64129b76ec44522173b4b62ff3439b92c770d23adaab8d401308c665c8d85ad74593a641dc80acc2b652779484351730c6861dd33f823803"
     },
     "sources": [
       {
@@ -11370,6 +11371,10 @@
         ],
         "urlPatterns": [
           {
+            "pattern": "https://rawkuma.net/series/*",
+            "kind": "item-or-chapter"
+          },
+          {
             "pattern": "https://rawkuma.net/manga/*",
             "kind": "item-or-chapter"
           }
@@ -11383,15 +11388,15 @@
       "schemaVersion": 2,
       "id": "rawkuma",
       "name": "Rawkuma",
-      "version": "1.0.8",
-      "versionCode": 9,
+      "version": "1.0.9",
+      "versionCode": 10,
       "apiVersion": 2,
       "wasm": "extension.wasm",
       "contentType": "manga",
       "publisher": {
         "id": "org.manatan.community.extensions",
         "publicKey": "88b67d201d387960b96b64b5c4ca39d5edceef6e8a088316449a2d5437a889ac",
-        "signature": "bac4820f6c0effe41afd9edaee6e39f8abcb3e2d90ec4b7fdbf42e52672d31c9dadceacb4ef5fcca30f28b9d08ef1799377245b6d59a11ff47c4501b7845f200"
+        "signature": "f2de45c47e3ea0cf64129b76ec44522173b4b62ff3439b92c770d23adaab8d401308c665c8d85ad74593a641dc80acc2b652779484351730c6861dd33f823803"
       },
       "description": "Japanese raw manga from Rawkuma.",
       "author": "Manatan Community",
@@ -11461,6 +11466,10 @@
             }
           ],
           "urlPatterns": [
+            {
+              "pattern": "https://rawkuma.net/series/*",
+              "kind": "item-or-chapter"
+            },
             {
               "pattern": "https://rawkuma.net/manga/*",
               "kind": "item-or-chapter"
