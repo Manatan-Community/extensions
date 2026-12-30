@@ -61,8 +61,8 @@ async function loadIndexes() {
     render();
   } catch (error) {
     state.loading = false;
-    catalog.innerHTML = `<div class="empty">Could not load extension indexes. ${escapeHtml(error.message)}</div>`;
-    resultCount.textContent = "Index loading failed";
+    catalog.innerHTML = `<div class="empty">Could not load the catalog. ${escapeHtml(error.message)}</div>`;
+    resultCount.textContent = "Catalog loading failed";
   }
 }
 
@@ -193,8 +193,9 @@ function renderCard(entry) {
   const size = formatBytes(entry.sizeBytes ?? entry.size);
   const rating = entry.contentRating ? `<span class="pill">${escapeHtml(entry.contentRating)}</span>` : "";
   const icon = renderIcon(entry);
-  const packageUrl = toRawUrl(entry.packageUrl);
-  const jsonUrl = `${siteBaseUrl}/${entry.media}.json`;
+  const id = encodeURIComponent(packageId);
+  const version = encodeURIComponent(entry.version);
+  const packageUrl = `https://github.com/Manatan-Community/extensions/releases/download/${id}-v${version}/${id}-${version}.manatanext`;
   return `
     <article class="card">
       <div class="card-main">
@@ -217,7 +218,7 @@ function renderCard(entry) {
       <div class="actions">
         <a href="${escapeAttribute(packageUrl)}">Download</a>
         <button type="button" data-copy="${escapeAttribute(packageUrl)}">Copy URL</button>
-        <a href="${escapeAttribute(jsonUrl)}">Install JSON</a>
+        <a href="add-repo/?open=0">Add stores</a>
       </div>
     </article>
   `;

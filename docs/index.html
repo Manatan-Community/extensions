@@ -13,11 +13,11 @@
         <a class="brand" href="./">Manatan Extensions</a>
         <nav class="nav-links" aria-label="Primary links">
           <a href="#catalog">Catalog</a>
-          <a href="add-repo/">Add Repo</a>
+          <a href="add-repo/">Add stores</a>
           <a href="https://github.com/Manatan-Community/extensions-source/tree/main/docs">Docs</a>
           <a class="icon-link" href="https://github.com/Manatan-Community/extensions" aria-label="GitHub repository" title="GitHub">
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 .5C5.7.5.7 5.6.7 11.9c0 5 3.3 9.3 8 10.8.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.7 2.1 2.8 1.5.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.7-1.6 8-5.8 8-10.8C23.3 5.6 18.3.5 12 .5Z"/>
+              <path d="M12 .5C5.7 .5 .7 5.6.7 11.9c0 5 3.3 9.3 8 10.8 .6 .1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.7 2.1 2.8 1.5.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1 .8 .8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7 .4 .4.8 1.1.8 2.2v3.3c0 .3.2 .7 .8.6 4.7-1.6 8-5.8 8-10.8C23.3 5.6 18.3.5 12 .5Z"/>
             </svg>
           </a>
           <a class="icon-link" href="https://discord.gg/Aabn2HadF3" aria-label="Discord" title="Discord">
@@ -33,16 +33,16 @@
       <section class="hero">
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <h1>Manga, video, and novel extensions in one index.</h1>
-            <p class="lede">Browse Manatan-native `.manatan2` WebAssembly components and add community repositories to Manatan.</p>
+            <h1>Manga, video, and novel extensions in one store.</h1>
+            <p class="lede">Add the Manatan Community store, Mihon and Aniyomi in one tap. Or choose the categories you want.</p>
             <div class="hero-actions">
-              <a class="button primary" href="add-repo/">Add to Manatan</a>
+              <a class="button primary" href="add-repo/">Add all stores</a>
               <a class="button" href="#catalog">Browse catalog</a>
-              <a class="button" href="https://github.com/Manatan-Community/extensions">GitHub</a>
+              <a class="button" href="add-repo/?open=0">Choose stores</a>
               <a class="button" href="https://github.com/Manatan-Community/extensions-source">Build an extension</a>
             </div>
           </div>
-          <div class="media-strip" aria-label="Media indexes">
+          <div class="media-strip" aria-label="Store categories">
             <a class="media-card manga" href="#catalog" data-jump-media="manga">
               <span>Manga</span>
               <strong id="manga-count">0</strong>
@@ -92,17 +92,16 @@
           </div>
         </div>
 
-        <div class="index-actions" aria-label="Index endpoints">
-          <button type="button" class="copy-button" data-copy="https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json">Copy manga index</button>
-          <button type="button" class="copy-button" data-copy="https://raw.githubusercontent.com/Manatan-Community/extensions/main/video.min.json">Copy video index</button>
-          <button type="button" class="copy-button" data-copy="https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json">Copy novel index</button>
-          <button type="button" class="copy-button" data-copy="https://raw.githubusercontent.com/Manatan-Community/extensions/main/catalog.min.json">Copy full catalog</button>
+        <div class="index-actions" aria-label="Store setup">
+          <button type="button" class="copy-button" data-copy="https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns">Copy Manatan store URL</button>
+          <a class="button" href="add-repo/?open=0#manual">Manual setup</a>
+          <a class="button" href="add-repo/?format=legacy">Older Manatan version</a>
         </div>
 
         <div id="catalog-list" class="catalog" aria-live="polite"></div>
       </section>
     </main>
 
-    <script src="app.js?v=20260710-manatan2"></script>
+    <script src="app.js?v=stores-2"></script>
   </body>
 </html>

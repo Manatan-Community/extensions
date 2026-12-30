@@ -1,3 +1,6 @@
+const storeUrl = "https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns";
+const params = new URLSearchParams(window.location.search);
+const legacy = params.get("format") === "legacy";
 const repoUrls = {
   manga: "https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json",
   video: "https://raw.githubusercontent.com/Manatan-Community/extensions/main/video.min.json",
@@ -20,6 +23,24 @@ const reposByMedia = {
   ]
 };
 
+if (!legacy) {
+  for (const media of Object.keys(reposByMedia)) {
+    repoUrls[media] = storeUrl;
+    reposByMedia[media][0] = { label: "Manatan Community", url: storeUrl };
+  }
+  const cards = [...document.querySelectorAll(".manual-card")];
+  cards[0].querySelector("h3").textContent = "Manatan Community";
+  cards[0].querySelector("p").textContent = "Use this same address for manga, video and novels.";
+  cards[1].remove();
+  cards[2].remove();
+}
+if (legacy) {
+  document.querySelector("h1").textContent = "Set up older versions";
+  document.querySelector(".lede").textContent = "For Manatan before 6.4.28, All adds separate manga, video and novel feeds plus Mihon and Aniyomi.";
+  document.querySelector("#manual h2").textContent = "Repository URLs";
+}
+const modeLink = document.querySelector("#format-switch");
+modeLink.textContent = legacy ? "Manatan 6.4.28 or newer" : "Older Manatan version";
 const repoLabels = {
   bundle: "All Repositories",
   manga: "Manga Repositories",
@@ -28,7 +49,6 @@ const repoLabels = {
 };
 
 const validRepos = ["bundle", "manga", "video", "novel"];
-const params = new URLSearchParams(window.location.search);
 const initialRepo = validRepos.includes(params.get("repo")) ? params.get("repo") : "bundle";
 const autoOpen = params.get("open") !== "0";
 
@@ -53,6 +73,7 @@ document.querySelectorAll(".repo-option").forEach((button) => {
   button.addEventListener("click", () => {
     selectedRepo = button.dataset.repo;
     setRepo(selectedRepo, false);
+    openManatan();
   });
 });
 
@@ -91,8 +112,12 @@ function setRepo(repo, shouldOpen) {
   if (!shouldOpen) url.searchParams.set("open", "0");
   window.history.replaceState(null, "", url);
   fallbackLink.href = buildFallbackUrl(repo);
+  const alternate = new URL(buildFallbackUrl(repo));
+  alternate.searchParams.set("format", legacy ? "store" : "legacy");
+  alternate.searchParams.set("open", "1");
+  modeLink.href = alternate.href;
 
-  status.textContent = `Ready to add ${repoLabels[repo]}.`;
+  status.textContent = legacy ? "Ready to add legacy repositories." : "Ready to add stores.";
   if (shouldOpen) window.setTimeout(openManatan, 200);
 }
 
@@ -125,8 +150,7 @@ function repoUrlsFor(repo) {
 }
 
 function allRepositoryLines() {
-  return Object.values(reposByMedia)
-    .flat()
+  return [...new Map(Object.values(reposByMedia).flat().map(item => [item.url, item])).values()]
     .map((item) => `${item.label}: ${item.url}`);
 }
 

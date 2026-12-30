@@ -6,20 +6,26 @@ It takes one click and helps more Manatan users and extension authors find the
 community repository.
 
 [![Website](https://img.shields.io/badge/website-catalog-0f766e)](https://manatan-community.github.io/extensions/)
-[![Add Repo](https://img.shields.io/badge/add-repo-2563eb)](https://manatan-community.github.io/extensions/add-repo/)
+[![Add stores](https://img.shields.io/badge/add-stores-2563eb)](https://manatan-community.github.io/extensions/add-repo/)
 [![Discord](https://img.shields.io/badge/discord-join-5865F2)](https://discord.gg/Aabn2HadF3)
 
 ## Usage
 
-Open the [Add to Manatan page](https://manatan-community.github.io/extensions/add-repo/)
-to add all three repositories, or use one media-specific index:
+[Add all three stores to Manatan](https://manatan-community.github.io/extensions/add-repo/)
+in one tap. This includes the Manatan Community store for manga, video and
+novels, the Mihon manga repository and the Aniyomi video repository.
 
-- [Manga repository: https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json](https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json)
-- [Video repository: https://raw.githubusercontent.com/Manatan-Community/extensions/main/video.min.json](https://raw.githubusercontent.com/Manatan-Community/extensions/main/video.min.json)
-- [Novel repository: https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json](https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json)
+To add only Manatan Community, copy this store URL into Manatan.
 
-Every installable artifact is a `.manatan2` WebAssembly component. Packages
-and indexes in this repository are generated from
+```text
+https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns
+```
+
+[Choose categories or copy individual URLs](https://manatan-community.github.io/extensions/add-repo/?open=0).
+For Manatan before 6.4.28, use the [older setup](https://manatan-community.github.io/extensions/add-repo/?format=legacy).
+
+The store's `.manatanext` packages and the legacy feeds use the same signed
+artifacts generated from
 [Manatan-Community/extensions-source](https://github.com/Manatan-Community/extensions-source).
 
 ## Links

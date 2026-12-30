@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Add Manatan Community Repositories</title>
+    <title>Add stores to Manatan</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../styles.css?v=20260611-inline">
   </head>
@@ -16,7 +16,7 @@
           <a href="https://github.com/Manatan-Community/extensions-source/tree/main/docs">Docs</a>
           <a class="icon-link" href="https://github.com/Manatan-Community/extensions" aria-label="GitHub repository" title="GitHub">
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 .5C5.7.5.7 5.6.7 11.9c0 5 3.3 9.3 8 10.8.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.7 2.1 2.8 1.5.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.7-1.6 8-5.8 8-10.8C23.3 5.6 18.3.5 12 .5Z"/>
+              <path d="M12 .5C5.7 .5 .7 5.6.7 11.9c0 5 3.3 9.3 8 10.8 .6 .1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.7 2.1 2.8 1.5.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1 .8 .8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7 .4 .4.8 1.1.8 2.2v3.3c0 .3.2 .7 .8.6 4.7-1.6 8-5.8 8-10.8C23.3 5.6 18.3.5 12 .5Z"/>
             </svg>
           </a>
           <a class="icon-link" href="https://discord.gg/Aabn2HadF3" aria-label="Discord" title="Discord">
@@ -32,23 +32,24 @@
       <section class="add-hero">
         <div class="wrap add-grid">
           <div>
-            <p class="eyebrow">One tap setup</p>
-            <h1>Add Manatan Community repositories.</h1>
-            <p class="lede">Open Manatan with the native manga, video, and novel repository URLs prefilled. If your platform does not open the app automatically, use the manual URLs below.</p>
+            <p class="eyebrow">One-tap setup</p>
+            <h1>Add stores to Manatan</h1>
+            <p class="lede">Choose All to add Manatan Community, Mihon and Aniyomi. The Community store includes manga, video and novels. For Manatan before 6.4.28, choose Older Manatan version.</p>
             <div class="hero-actions">
               <a id="auto-open" class="button primary" href="#">Open Manatan</a>
+              <a class="button" id="format-switch" href="?format=legacy">Older Manatan version</a>
               <a class="button" href="#manual">Manual URLs</a>
             </div>
-            <p id="status" class="add-status" role="status">Preparing repository link...</p>
+            <p id="status" class="add-status" role="status">Preparing setup link…</p>
           </div>
 
-          <div class="install-panel add-panel" aria-label="Repository selection">
+          <div class="install-panel add-panel" aria-label="Store selection">
             <div class="panel-head">
-              <span>Repository set</span>
-              <button id="copy-callback" type="button" class="copy-button">Copy callback</button>
+              <span>Categories</span>
+              <button id="copy-callback" type="button" class="copy-button">Copy setup link</button>
             </div>
-            <div class="repo-options" role="group" aria-label="Repository type">
-              <button type="button" class="repo-option active" data-repo="bundle">All repos</button>
+            <div class="repo-options" role="group" aria-label="Category">
+              <button type="button" class="repo-option active" data-repo="bundle">All</button>
               <button type="button" class="repo-option" data-repo="manga">Manga</button>
               <button type="button" class="repo-option" data-repo="video">Video</button>
               <button type="button" class="repo-option" data-repo="novel">Novel</button>
@@ -56,8 +57,8 @@
             <code id="callback-url"></code>
             <div class="endpoint-grid single">
               <a id="android-intent" href="#">Android intent</a>
-              <a id="scheme-link" href="#">Universal callback</a>
-              <a id="fallback-link" href="../">Catalog</a>
+              <a id="scheme-link" href="#">App link</a>
+              <a id="fallback-link" href="../">Manual fallback</a>
             </div>
           </div>
         </div>
@@ -67,9 +68,9 @@
         <div class="section-head">
           <div>
             <p class="eyebrow">Manual setup</p>
-            <h2>Repository URLs</h2>
+            <h2>Store URLs</h2>
           </div>
-          <button type="button" class="copy-button" data-copy-all>Copy all repos</button>
+          <button type="button" class="copy-button" data-copy-all>Copy all URLs</button>
         </div>
 
         <div class="manual-grid">
@@ -93,13 +94,13 @@
           </article>
           <article class="manual-card">
             <h3>Mihon Manga Extensions</h3>
-            <p>Use this manga extension feed while the Manatan catalog is still growing.</p>
+            <p>Add manga sources from Keiyoushi.</p>
             <code data-url="mihonManga"></code>
             <button type="button" class="copy-button" data-copy-url="mihonManga">Copy</button>
           </article>
           <article class="manual-card">
             <h3>Aniyomi Video Extensions</h3>
-            <p>Use this video extension feed while the Manatan catalog is still growing.</p>
+            <p>Add video sources from Yuzono.</p>
             <code data-url="aniyomiVideo"></code>
             <button type="button" class="copy-button" data-copy-url="aniyomiVideo">Copy</button>
           </article>
@@ -107,6 +108,6 @@
       </section>
     </main>
 
-    <script src="../add-repo.js?v=20260831-raw-indexes"></script>
+    <script src="../add-repo.js?v=stores-2"></script>
   </body>
 </html>
