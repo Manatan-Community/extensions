@@ -10,9 +10,9 @@ const repoUrls = {
   novel:
     "https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json",
   mihonManga:
-    "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+    legacy ? "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb" : "https://manatan-community.github.io/extensions/mihon/index.json",
   aniyomiVideo:
-    "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json",
+    legacy ? "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json" : "https://manatan-community.github.io/extensions/aniyomi/index.json",
 };
 
 const reposByMedia = {
