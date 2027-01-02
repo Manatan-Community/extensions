@@ -295,16 +295,14 @@ i img {
   object-fit: cover;
 }
 .included i {
-  background: #ddf6ef;
-  color: #0d6958;
+  background: transparent;
 }
 .included a:nth-child(2) i {
   background: #e0edff;
-  color: #274b98;
 }
-.included a:last-child i {
-  background: #f6e4ff;
-  color: #743b88;
+.included a:nth-child(2) img {
+  width: 72%;
+  height: 72%;
 }
 small {
   display: block;
