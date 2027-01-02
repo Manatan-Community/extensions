@@ -2,6 +2,8 @@ const storeUrl =
   "https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns";
 const params = new URLSearchParams(window.location.search);
 const legacy = params.get("format") === "legacy";
+const compatible = ["compat", "store"].includes(params.get("format"));
+const catalogFile = compatible ? "index.json" : "store.mns";
 const repoUrls = {
   manga:
     "https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json",
@@ -10,9 +12,9 @@ const repoUrls = {
   novel:
     "https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json",
   mihonManga:
-    legacy ? "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb" : "https://manatan-community.github.io/extensions/mihon/index.json",
+    legacy ? "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb" : "https://manatan-community.github.io/extensions/mihon/" + catalogFile,
   aniyomiVideo:
-    legacy ? "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json" : "https://manatan-community.github.io/extensions/aniyomi/index.json",
+    legacy ? "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json" : "https://manatan-community.github.io/extensions/aniyomi/" + catalogFile,
 };
 
 const reposByMedia = {
@@ -45,10 +47,15 @@ if (legacy) {
     "For Manatan before 6.4.28, All adds separate manga, video and novel feeds plus Mihon and Aniyomi.";
   document.querySelector("#manual h2").textContent = "Repository URLs";
 }
+const compatLink = document.querySelector("#compat-switch");
+if (compatible) {
+  document.querySelector("h1").textContent = "Set up Manatan 6.4.28–6.4.30";
+  compatLink.textContent = "Use the new forwarding stores";
+}
 const modeLink = document.querySelector("#format-switch");
 modeLink.textContent = legacy
-  ? "Manatan 6.4.28 or newer"
-  : "Older Manatan version";
+  ? "Use the new forwarding stores"
+  : "Manatan before 6.4.28";
 const repoLabels = {
   bundle: "All Repositories",
   manga: "Manga Repositories",
@@ -131,9 +138,13 @@ function setRepo(repo, shouldOpen) {
   if (!landing) window.history.replaceState(null, "", url);
   fallbackLink.href = buildFallbackUrl(repo);
   const alternate = new URL(buildFallbackUrl(repo));
-  alternate.searchParams.set("format", legacy ? "store" : "legacy");
+  alternate.searchParams.set("format", legacy ? "forward" : "legacy");
   alternate.searchParams.set("open", "1");
   modeLink.href = alternate.href;
+  const bundle = new URL(buildFallbackUrl("bundle"));
+  bundle.searchParams.set("format", compatible ? "forward" : "compat");
+  bundle.searchParams.set("open", "1");
+  compatLink.href = bundle.href;
 
   autoOpenLink.textContent = legacy
     ? "Add all repositories"
