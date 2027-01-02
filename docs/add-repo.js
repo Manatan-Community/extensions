@@ -1,26 +1,30 @@
-const storeUrl = "https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns";
+const storeUrl =
+  "https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns";
 const params = new URLSearchParams(window.location.search);
 const legacy = params.get("format") === "legacy";
 const repoUrls = {
-  manga: "https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json",
-  video: "https://raw.githubusercontent.com/Manatan-Community/extensions/main/video.min.json",
-  novel: "https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json",
-  mihonManga: "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
-  aniyomiVideo: "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json"
+  manga:
+    "https://raw.githubusercontent.com/Manatan-Community/extensions/main/manga.min.json",
+  video:
+    "https://raw.githubusercontent.com/Manatan-Community/extensions/main/video.min.json",
+  novel:
+    "https://raw.githubusercontent.com/Manatan-Community/extensions/main/novel.min.json",
+  mihonManga:
+    "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+  aniyomiVideo:
+    "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json",
 };
 
 const reposByMedia = {
   manga: [
     { label: "Manatan manga", url: repoUrls.manga },
-    { label: "Mihon Manga Extensions", url: repoUrls.mihonManga }
+    { label: "Mihon Manga Extensions", url: repoUrls.mihonManga },
   ],
   video: [
     { label: "Manatan video", url: repoUrls.video },
-    { label: "Aniyomi Video Extensions", url: repoUrls.aniyomiVideo }
+    { label: "Aniyomi Video Extensions", url: repoUrls.aniyomiVideo },
   ],
-  novel: [
-    { label: "Manatan novel", url: repoUrls.novel }
-  ]
+  novel: [{ label: "Manatan novel", url: repoUrls.novel }],
 };
 
 if (!legacy) {
@@ -30,27 +34,36 @@ if (!legacy) {
   }
   const cards = [...document.querySelectorAll(".manual-card")];
   cards[0].querySelector("h3").textContent = "Manatan Community";
-  cards[0].querySelector("p").textContent = "Use this same address for manga, video and novels.";
+  cards[0].querySelector("p").textContent =
+    "Manga, video, novels and offline pronunciation audio.";
   cards[1].remove();
   cards[2].remove();
 }
 if (legacy) {
   document.querySelector("h1").textContent = "Set up older versions";
-  document.querySelector(".lede").textContent = "For Manatan before 6.4.28, All adds separate manga, video and novel feeds plus Mihon and Aniyomi.";
+  document.querySelector(".lede").textContent =
+    "For Manatan before 6.4.28, All adds separate manga, video and novel feeds plus Mihon and Aniyomi.";
   document.querySelector("#manual h2").textContent = "Repository URLs";
 }
 const modeLink = document.querySelector("#format-switch");
-modeLink.textContent = legacy ? "Manatan 6.4.28 or newer" : "Older Manatan version";
+modeLink.textContent = legacy
+  ? "Manatan 6.4.28 or newer"
+  : "Older Manatan version";
 const repoLabels = {
   bundle: "All Repositories",
   manga: "Manga Repositories",
   video: "Video Repositories",
-  novel: "Novel Repository"
+  novel: "Novel Repository",
 };
 
 const validRepos = ["bundle", "manga", "video", "novel"];
-const initialRepo = validRepos.includes(params.get("repo")) ? params.get("repo") : "bundle";
-const autoOpen = params.get("open") !== "0";
+const initialRepo = validRepos.includes(params.get("repo"))
+  ? params.get("repo")
+  : "bundle";
+const landing = !/\/add-repo\/(?:index\.html)?$/.test(
+  new URL(window.location.href).pathname,
+);
+const autoOpen = !landing && params.get("open") !== "0";
 
 const callbackUrl = document.querySelector("#callback-url");
 const schemeLink = document.querySelector("#scheme-link");
@@ -78,17 +91,22 @@ document.querySelectorAll(".repo-option").forEach((button) => {
 });
 
 document.querySelectorAll("[data-copy-url]").forEach((button) => {
-  button.addEventListener("click", () => copyText(button, repoUrls[button.dataset.copyUrl]));
+  button.addEventListener("click", () =>
+    copyText(button, repoUrls[button.dataset.copyUrl]),
+  );
 });
 
 document.querySelector("[data-copy-all]").addEventListener("click", (event) => {
   copyText(event.currentTarget, allRepositoryLines().join("\n"));
 });
 
-copyCallback.addEventListener("click", () => copyText(copyCallback, currentSchemeUrl));
+copyCallback.addEventListener("click", () =>
+  copyText(copyCallback, currentSchemeUrl),
+);
 
 autoOpenLink.addEventListener("click", (event) => {
   event.preventDefault();
+  setRepo("bundle", false);
   openManatan();
 });
 
@@ -105,19 +123,25 @@ function setRepo(repo, shouldOpen) {
   callbackUrl.textContent = currentSchemeUrl;
   schemeLink.href = currentSchemeUrl;
   androidIntent.href = currentIntentUrl;
-  autoOpenLink.href = currentSchemeUrl;
+  autoOpenLink.href = buildSchemeUrl("bundle");
 
   const url = new URL(window.location.href);
   url.searchParams.set("repo", repo);
   if (!shouldOpen) url.searchParams.set("open", "0");
-  window.history.replaceState(null, "", url);
+  if (!landing) window.history.replaceState(null, "", url);
   fallbackLink.href = buildFallbackUrl(repo);
   const alternate = new URL(buildFallbackUrl(repo));
   alternate.searchParams.set("format", legacy ? "store" : "legacy");
   alternate.searchParams.set("open", "1");
   modeLink.href = alternate.href;
 
-  status.textContent = legacy ? "Ready to add legacy repositories." : "Ready to add stores.";
+  autoOpenLink.textContent = legacy
+    ? "Add all repositories"
+    : "Add all 3 stores";
+  status.textContent =
+    repo === "bundle"
+      ? "Manatan Community, Mihon and Aniyomi"
+      : "Selected " + repoLabels[repo];
   if (shouldOpen) window.setTimeout(openManatan, 200);
 }
 
@@ -150,8 +174,13 @@ function repoUrlsFor(repo) {
 }
 
 function allRepositoryLines() {
-  return [...new Map(Object.values(reposByMedia).flat().map(item => [item.url, item])).values()]
-    .map((item) => `${item.label}: ${item.url}`);
+  return [
+    ...new Map(
+      Object.values(reposByMedia)
+        .flat()
+        .map((item) => [item.url, item]),
+    ).values(),
+  ].map((item) => `${item.label}: ${item.url}`);
 }
 
 function buildIntentUrl(schemeUrl) {
@@ -161,6 +190,13 @@ function buildIntentUrl(schemeUrl) {
 
 function buildFallbackUrl(repo) {
   const fallback = new URL(window.location.href);
+  if (landing)
+    fallback.pathname = fallback.pathname.replace(
+      /(index\.html)?$/,
+      "add-repo/",
+    );
+  fallback.searchParams.delete("project");
+  fallback.hash = "";
   fallback.searchParams.set("repo", repo);
   fallback.searchParams.set("open", "0");
   return fallback.toString();
@@ -171,7 +207,7 @@ function openManatan() {
   const isAndroid = /Android/i.test(navigator.userAgent);
   window.location.href = isAndroid ? currentIntentUrl : currentSchemeUrl;
   window.setTimeout(() => {
-    status.textContent = "If Manatan did not open, use a manual URL below.";
+    status.textContent = "If Manatan didn’t open, choose Store URLs above.";
   }, 1400);
 }
 

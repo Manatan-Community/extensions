@@ -1,107 +1,205 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Manatan Community Extensions</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=20260611-inline">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="manatan-store" content="Manatan-Community/extensions" />
+    <meta
+      name="description"
+      content="Explore manga, video, novels and offline pronunciation audio. Add Manatan Community, Mihon and Aniyomi together."
+    />
+    <title>Manatan Community Store</title>
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=community3" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="wrap nav">
-        <a class="brand" href="./">Manatan Extensions</a>
-        <nav class="nav-links" aria-label="Primary links">
-          <a href="#catalog">Catalog</a>
-          <a href="add-repo/">Add stores</a>
-          <a href="https://github.com/Manatan-Community/extensions-source/tree/main/docs">Docs</a>
-          <a class="icon-link" href="https://github.com/Manatan-Community/extensions" aria-label="GitHub repository" title="GitHub">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 .5C5.7 .5 .7 5.6.7 11.9c0 5 3.3 9.3 8 10.8 .6 .1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.7 2.1 2.8 1.5.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1 .8 .8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7 .4 .4.8 1.1.8 2.2v3.3c0 .3.2 .7 .8.6 4.7-1.6 8-5.8 8-10.8C23.3 5.6 18.3.5 12 .5Z"/>
-            </svg>
-          </a>
-          <a class="icon-link" href="https://discord.gg/Aabn2HadF3" aria-label="Discord" title="Discord">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M19.5 4.7A18.6 18.6 0 0 0 15 3.3l-.2.4c1.6.4 2.3 1 2.3 1A15.2 15.2 0 0 0 12 3.8c-1.7 0-3.4.3-5.1.9 0 0 .7-.7 2.4-1l-.2-.4a18.6 18.6 0 0 0-4.6 1.4C1.7 8.8 1 12.8 1.4 16.8A18.9 18.9 0 0 0 7 19.6l.7-1.1c-1.2-.4-2.3-1-3.3-1.8l.8.4c3.1 1.4 6.4 1.9 10.1.4a13 13 0 0 0 3.5-1.9c-1 .8-2.1 1.4-3.4 1.8l.7 1.1a18.7 18.7 0 0 0 5.6-2.8c.5-4.7-.8-8.6-2.2-11Zm-11 9.7c-1.1 0-2-1-2-2.1s.9-2.1 2-2.1 2 1 2 2.1-.9 2.1-2 2.1Zm7 0c-1.1 0-2-1-2-2.1s.9-2.1 2-2.1 2 1 2 2.1-.9 2.1-2 2.1Z"/>
-            </svg>
-          </a>
-        </nav>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <h1>Manga, video, and novel extensions in one store.</h1>
-            <p class="lede">Add the Manatan Community store, Mihon and Aniyomi in one tap. Or choose the categories you want.</p>
-            <div class="hero-actions">
-              <a class="button primary" href="add-repo/">Add all stores</a>
-              <a class="button" href="#catalog">Browse catalog</a>
-              <a class="button" href="add-repo/?open=0">Choose stores</a>
-              <a class="button" href="https://github.com/Manatan-Community/extensions-source">Build an extension</a>
+    <a class="skip" href="#catalog">Skip to catalog</a>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="./index.html"
+          ><img src="./favicon.svg" alt="" width="36" height="36" />Manatan</a
+        >
+        <a href="#manual">Store URLs</a
+        ><a href="https://github.com/Manatan-Community/extensions">GitHub</a
+        ><button id="share">Share</button>
+      </nav>
+      <div class="wrap hero">
+        <div>
+          <h1>Manatan Community</h1>
+          <p class="lede">
+            Explore manga, video, novels and offline pronunciation audio. Add
+            all three stores in one tap.
+          </p>
+          <div class="actions">
+            <a
+              id="auto-open"
+              href="manatan://add-repos?name=All+Repositories&amp;source=manatan-community&amp;mangaUrl=https%3A%2F%2Fgithub.com%2FManatan-Community%2Fextensions%2Freleases%2Flatest%2Fdownload%2Fstore.mns&amp;mangaUrl=https%3A%2F%2Fraw.githubusercontent.com%2Fkeiyoushi%2Fextensions%2Frepo%2Findex.pb&amp;videoUrl=https%3A%2F%2Fgithub.com%2FManatan-Community%2Fextensions%2Freleases%2Flatest%2Fdownload%2Fstore.mns&amp;videoUrl=https%3A%2F%2Fraw.githubusercontent.com%2Fyuzono%2Fanime-repo%2Frepo%2Findex.min.json&amp;novelUrl=https%3A%2F%2Fgithub.com%2FManatan-Community%2Fextensions%2Freleases%2Flatest%2Fdownload%2Fstore.mns"
+              >Add all 3 stores</a
+            ><a href="https://manatan.com/download">Get the app</a>
+          </div>
+          <p id="status" role="status"></p>
+        </div>
+        <div class="fan" aria-hidden="true">
+          <div class="art novel"><span>Novels</span><b>物語</b></div>
+          <div class="art video"><span>Video</span><b>▶</b></div>
+          <div class="art audio">
+            <span>Word audio</span><strong>Japanese<br />Ultimate Audio</strong>
+            <div>
+              <em></em><em></em><em></em><em></em><em></em><em></em><em></em
+              ><em></em><em></em><em></em><em></em><em></em><em></em><em></em
+              ><em></em><em></em><em></em><em></em><em></em><em></em><em></em>
             </div>
           </div>
-          <div class="media-strip" aria-label="Store categories">
-            <a class="media-card manga" href="#catalog" data-jump-media="manga">
-              <span>Manga</span>
-              <strong id="manga-count">0</strong>
-              <small>chapters and pages</small>
-            </a>
-            <a class="media-card video" href="#catalog" data-jump-media="video">
-              <span>Video</span>
-              <strong id="video-count">0</strong>
-              <small>episodes and streams</small>
-            </a>
-            <a class="media-card novel" href="#catalog" data-jump-media="novel">
-              <span>Novel</span>
-              <strong id="novel-count">0</strong>
-              <small>chapters and text</small>
-            </a>
-          </div>
         </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="included" aria-label="Included stores">
+        <a href="#manual"
+          ><i>学</i>
+          <div>
+            <strong>Manatan Community</strong
+            ><small>Extensions and audio</small>
+          </div></a
+        >
+        <a href="#manual"
+          ><i>漫</i>
+          <div>
+            <strong>Mihon</strong><small>Manga from Keiyoushi</small>
+          </div></a
+        >
+        <a href="#manual"
+          ><i>動</i>
+          <div><strong>Aniyomi</strong><small>Video from Yuzono</small></div></a
+        >
       </section>
-
-      <section id="catalog" class="wrap catalog-section">
+      <section id="catalog">
+        <div class="tools">
+          <h2>In this store</h2>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search projects"
+            aria-label="Search projects"
+          />
+          <select id="language" aria-label="Language">
+            <option value="">All languages</option>
+          </select>
+        </div>
+        <div class="chips" aria-label="Content type" role="group"></div>
+        <p role="alert" id="warning"></p>
+        <div id="list"></div>
+        <p role="status" id="results">Loading projects…</p>
+      </section>
+      <section id="manual" class="wrap manual-section">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Catalog</p>
-            <h2>Available Extensions</h2>
+            <p class="eyebrow">Manual setup</p>
+            <h2>Store URLs</h2>
           </div>
-          <p id="result-count">Loading extensions...</p>
+          <button type="button" class="copy-button" data-copy-all>
+            Copy all URLs
+          </button>
         </div>
 
-        <div class="toolbar" aria-label="Catalog controls">
-          <div class="tabs" role="tablist" aria-label="Media type">
-            <button class="tab active" type="button" data-media="all">All <span id="total-count">0</span></button>
-            <button class="tab" type="button" data-media="manga">Manga</button>
-            <button class="tab" type="button" data-media="video">Video</button>
-            <button class="tab" type="button" data-media="novel">Novel</button>
-          </div>
-          <div class="filters">
-            <label class="field">
-              <span>Language</span>
-              <select id="language-filter">
-                <option value="all">All languages</option>
-              </select>
-            </label>
-            <label class="field search">
-              <span>Search</span>
-              <input id="search" type="search" placeholder="Name, package ID, source">
-            </label>
-          </div>
+        <div class="manual-grid">
+          <article class="manual-card">
+            <h3>Manatan manga</h3>
+            <p>Use this for Manatan-native manga extensions.</p>
+            <code data-url="manga"></code>
+            <button type="button" class="copy-button" data-copy-url="manga">
+              Copy
+            </button>
+          </article>
+          <article class="manual-card">
+            <h3>Manatan video</h3>
+            <p>Use this for Manatan-native video extensions.</p>
+            <code data-url="video"></code>
+            <button type="button" class="copy-button" data-copy-url="video">
+              Copy
+            </button>
+          </article>
+          <article class="manual-card">
+            <h3>Manatan novel</h3>
+            <p>Use this for Manatan-native novel extensions.</p>
+            <code data-url="novel"></code>
+            <button type="button" class="copy-button" data-copy-url="novel">
+              Copy
+            </button>
+          </article>
+          <article class="manual-card">
+            <h3>Mihon</h3>
+            <p>Add manga sources from Keiyoushi.</p>
+            <code data-url="mihonManga"></code>
+            <button
+              type="button"
+              class="copy-button"
+              data-copy-url="mihonManga"
+            >
+              Copy
+            </button>
+          </article>
+          <article class="manual-card">
+            <h3>Aniyomi</h3>
+            <p>Add video sources from Yuzono.</p>
+            <code data-url="aniyomiVideo"></code>
+            <button
+              type="button"
+              class="copy-button"
+              data-copy-url="aniyomiVideo"
+            >
+              Copy
+            </button>
+          </article>
         </div>
-
-        <div class="index-actions" aria-label="Store setup">
-          <button type="button" class="copy-button" data-copy="https://github.com/Manatan-Community/extensions/releases/latest/download/store.mns">Copy Manatan store URL</button>
-          <a class="button" href="add-repo/?open=0#manual">Manual setup</a>
-          <a class="button" href="add-repo/?format=legacy">Older Manatan version</a>
-        </div>
-
-        <div id="catalog-list" class="catalog" aria-live="polite"></div>
       </section>
+      <details id="options">
+        <summary>Setup by category and app links</summary>
+        <div class="install-panel add-panel" aria-label="Store selection">
+          <div class="panel-head">
+            <span>Categories</span>
+            <button id="copy-callback" type="button" class="copy-button">
+              Copy setup link
+            </button>
+          </div>
+          <div class="repo-options" role="group" aria-label="Category">
+            <button type="button" class="repo-option active" data-repo="bundle">
+              All
+            </button>
+            <button type="button" class="repo-option" data-repo="manga">
+              Manga
+            </button>
+            <button type="button" class="repo-option" data-repo="video">
+              Video
+            </button>
+            <button type="button" class="repo-option" data-repo="novel">
+              Novel
+            </button>
+          </div>
+          <code id="callback-url"></code>
+          <div class="endpoint-grid single">
+            <a id="android-intent" href="#">Android intent</a>
+            <a id="scheme-link" href="#">App link</a>
+            <a id="fallback-link" href="../">Manual fallback</a>
+          </div>
+        </div>
+      </details>
+      <a id="format-switch" href="./add-repo/?format=legacy"
+        >Older Manatan version</a
+      >
     </main>
-
-    <script src="app.js?v=stores-2"></script>
+    <footer class="wrap">
+      <a href="https://discord.gg/Aabn2HadF3">Discord</a
+      ><a
+        href="https://github.com/Manatan-Community/extensions-source/tree/main/docs"
+        >Documentation</a
+      ><a href="https://manatan.com/">About Manatan</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <div id="detail"></div>
+    </dialog>
+    <script src="./add-repo.js?v=community3"></script>
+    <script src="./app.js?v=community3"></script>
   </body>
 </html>

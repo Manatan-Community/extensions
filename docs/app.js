@@ -1,304 +1,270 @@
-const mediaTypes = ["manga", "video", "novel"];
-const siteBaseUrl = window.location.protocol === "file:"
-  ? "https://manatan-community.github.io/extensions"
-  : window.location.href.replace(/\/(?:index\.html)?(?:[?#].*)?$/, "");
-const cacheKey = Date.now().toString();
-const state = {
-  activeMedia: "all",
-  language: "all",
-  query: "",
-  loading: true,
-  summaryCounts: {},
-  entries: []
-};
-
-const catalog = document.querySelector("#catalog-list");
-const resultCount = document.querySelector("#result-count");
-const search = document.querySelector("#search");
-const languageFilter = document.querySelector("#language-filter");
-
-document.querySelectorAll(".tab").forEach((button) => {
-  button.addEventListener("click", () => setMedia(button.dataset.media));
-});
-
-document.querySelectorAll("[data-jump-media]").forEach((link) => {
-  link.addEventListener("click", () => setMedia(link.dataset.jumpMedia));
-});
-
-document.querySelectorAll("[data-copy]").forEach((button) => {
-  button.addEventListener("click", () => copyText(button, button.dataset.copy));
-});
-
-search.addEventListener("input", () => {
-  state.query = search.value.trim().toLowerCase();
-  render();
-});
-
-languageFilter.addEventListener("change", () => {
-  state.language = languageFilter.value;
-  render();
-});
-
-loadIndexes();
-
-async function loadIndexes() {
-  try {
-    if (await loadCatalog()) return;
-
-    const indexes = await loadIndexSummary();
-    setStatsFromSummary(indexes);
-    const listCacheKey = indexes.map((entry) => `${entry.media}-${entry.count ?? 0}`).join(".");
-    const groups = await Promise.all(
-      indexes.map(async ({ media, index }) => {
-        const items = await fetchJson(index, listCacheKey);
-        return items.map((item) => normalizeEntry(item, media));
-      })
-    );
-    state.entries = groups.flat().sort((a, b) => a.name.localeCompare(b.name));
-    state.loading = false;
-    setStats();
-    setLanguages();
-    render();
-  } catch (error) {
-    state.loading = false;
-    catalog.innerHTML = `<div class="empty">Could not load the catalog. ${escapeHtml(error.message)}</div>`;
-    resultCount.textContent = "Catalog loading failed";
-  }
-}
-
-async function loadCatalog() {
-  try {
-    const entries = await fetchJson("catalog.min.json", cacheKey, "no-store");
-    if (!Array.isArray(entries)) return false;
-    state.entries = entries.map((entry) => normalizeEntry(entry)).sort((a, b) => a.name.localeCompare(b.name));
-    state.loading = false;
-    setStats();
-    setLanguages();
-    render();
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-async function loadIndexSummary() {
-  try {
-    const indexRoot = await fetchJson("index.json", cacheKey, "no-store");
-    if (Array.isArray(indexRoot.indexes)) {
-      return indexRoot.indexes.filter((entry) => mediaTypes.includes(entry.media));
-    }
-  } catch {
-    // Some Pages configurations only serve the media indexes. Fall back cleanly.
-  }
-  return mediaTypes.map((media) => ({ media, index: `${media}.min.json` }));
-}
-
-async function fetchJson(path, version, cache = "default") {
-  const response = await fetch(`${siteBaseUrl}/${path}?v=${encodeURIComponent(version)}`, { cache });
-  if (!response.ok) throw new Error(`${path} returned ${response.status}`);
-  return response.json();
-}
-
-function normalizeEntry(entry, media) {
-  return {
-    ...entry,
-    media: entry.media || media || entry.mediaKind,
-    lang: entry.lang || entry.language || "all",
-    version: entry.version || entry.versionName || "",
-    packageId: entry.packageId || entry.id
+(() => {
+  const root = new URL(".", document.currentScript.src);
+  const $ = (selector) => document.querySelector(selector);
+  const make = (tag, text, cls) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
   };
-}
-
-function setMedia(media) {
-  state.activeMedia = media;
-  document.querySelectorAll(".tab").forEach((tab) => {
-    tab.classList.toggle("active", tab.dataset.media === media);
-  });
-  render();
-}
-
-function setStats() {
-  document.querySelector("#total-count").textContent = state.entries.length;
-  for (const media of mediaTypes) {
-    document.querySelector(`#${media}-count`).textContent = state.entries.filter((entry) => entry.media === media).length;
-  }
-}
-
-function setStatsFromSummary(indexes) {
-  state.summaryCounts = Object.fromEntries(
-    indexes.map((entry) => [entry.media, Number.isFinite(entry.count) ? entry.count : 0])
-  );
-  const total = mediaTypes.reduce((sum, media) => sum + (state.summaryCounts[media] || 0), 0);
-  document.querySelector("#total-count").textContent = total;
-  for (const media of mediaTypes) {
-    document.querySelector(`#${media}-count`).textContent = state.summaryCounts[media] || 0;
-  }
-  resultCount.textContent = `${total} extensions`;
-}
-
-function setLanguages() {
-  languageFilter.querySelectorAll("option:not([value='all'])").forEach((option) => option.remove());
-  const languages = [...new Set(state.entries.map((entry) => entry.lang))].sort();
-  for (const language of languages) {
-    const option = document.createElement("option");
-    option.value = language;
-    option.textContent = language;
-    languageFilter.append(option);
-  }
-}
-
-function render() {
-  if (state.loading) {
-    const count = state.activeMedia === "all"
-      ? mediaTypes.reduce((sum, media) => sum + (state.summaryCounts[media] || 0), 0)
-      : state.summaryCounts[state.activeMedia] || 0;
-    resultCount.textContent = `${count} ${count === 1 ? "extension" : "extensions"}`;
-    catalog.innerHTML = '<div class="empty">Loading catalog...</div>';
-    return;
-  }
-
-  const entries = state.entries.filter((entry) => {
-    const mediaMatch = state.activeMedia === "all" || entry.media === state.activeMedia;
-    const languageMatch = state.language === "all" || entry.lang === state.language;
-    const haystack = [
-      entry.name,
-      entry.id,
-      entry.packageId,
-      entry.lang,
-      entry.version,
-      ...(entry.sourceIds || []),
-      ...(entry.sources || []).flatMap((source) => [source.id, source.name])
-    ]
-      .join(" ")
-      .toLowerCase();
-    return mediaMatch && languageMatch && (!state.query || haystack.includes(state.query));
-  });
-
-  resultCount.textContent = `${entries.length} ${entries.length === 1 ? "extension" : "extensions"}`;
-
-  if (entries.length === 0) {
-    catalog.innerHTML = '<div class="empty">No extensions match the current filters.</div>';
-    return;
-  }
-
-  catalog.innerHTML = entries.map(renderCard).join("");
-  catalog.querySelectorAll("[data-copy]").forEach((button) => {
-    button.addEventListener("click", () => copyText(button, button.dataset.copy));
-  });
-}
-
-function renderCard(entry) {
-  const packageId = entry.packageId || entry.id;
-  const subtitle = getSubtitle(entry, packageId);
-  const size = formatBytes(entry.sizeBytes ?? entry.size);
-  const rating = entry.contentRating ? `<span class="pill">${escapeHtml(entry.contentRating)}</span>` : "";
-  const icon = renderIcon(entry);
-  const id = encodeURIComponent(packageId);
-  const version = encodeURIComponent(entry.version);
-  const packageUrl = `https://github.com/Manatan-Community/extensions/releases/download/${id}-v${version}/${id}-${version}.manatanext`;
-  return `
-    <article class="card">
-      <div class="card-main">
-        ${icon}
-        <div class="card-body">
-          <div class="card-title">
-            <h3>${escapeHtml(entry.name)}</h3>
-            <span class="pill ${entry.media}">${escapeHtml(entry.media)}</span>
-          </div>
-          <div class="card-subtitle">${escapeHtml(subtitle)}</div>
-          <div class="meta">
-            <span class="pill">${escapeHtml(entry.lang)}</span>
-            <span class="pill">v${escapeHtml(entry.version)} (${entry.versionCode})</span>
-            <span class="pill">${size}</span>
-            ${rating}
-          </div>
-          <div class="hash">sha256 ${escapeHtml(entry.sha256)}</div>
-        </div>
-      </div>
-      <div class="actions">
-        <a href="${escapeAttribute(packageUrl)}">Download</a>
-        <button type="button" data-copy="${escapeAttribute(packageUrl)}">Copy URL</button>
-        <a href="add-repo/?open=0">Add stores</a>
-      </div>
-    </article>
-  `;
-}
-
-function getSubtitle(entry, packageId) {
-  const labels = [packageId, ...getSourceLabels(entry)];
-  const seen = new Set();
-  const unique = labels
-    .map((label) => String(label || "").trim())
-    .filter((label) => {
-      if (!label) return false;
-      const key = label.toLowerCase();
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    });
-  return unique.join(" · ") || "Unknown source";
-}
-
-function renderIcon(entry) {
-  const initial = Array.from(String(entry.name || entry.id || "?").trim())[0] || "?";
-  const iconUrl = entry.iconUrl ? toRawUrl(entry.iconUrl) : "";
-  const image = iconUrl
-    ? `<img src="${escapeAttribute(iconUrl)}" alt="" loading="lazy" onerror="this.closest('.extension-icon').classList.add('missing'); this.remove();">`
-    : "";
-  return `
-    <div class="extension-icon ${escapeAttribute(entry.media)}${iconUrl ? "" : " missing"}" aria-hidden="true">
-      ${image}
-      <span>${escapeHtml(initial.toUpperCase())}</span>
-    </div>
-  `;
-}
-
-function getSourceLabels(entry) {
-  if (Array.isArray(entry.sources) && entry.sources.length) {
-    return entry.sources.map((source) => source.name || source.id).filter(Boolean);
-  }
-  if (Array.isArray(entry.sourceIds) && entry.sourceIds.length) {
-    return entry.sourceIds;
-  }
-  return [];
-}
-
-function toRawUrl(path) {
-  if (!path) return "";
-  if (/^https?:\/\//i.test(path)) return path;
-  return `${siteBaseUrl}/${String(path).replace(/^\/+/, "")}`;
-}
-
-async function copyText(button, text) {
-  const original = button.textContent;
-  try {
-    await navigator.clipboard.writeText(text);
+  const types = {
+    manga: "Manga",
+    video: "Video",
+    novel: "Novels",
+    audio: "Audio",
+    dictionary: "Dictionaries",
+    flashcards: "Flashcards",
+  };
+  const names = new Intl.DisplayNames(["en"], { type: "language" });
+  const language = (code) => {
+    if (code === "all") return "Multilingual";
+    try {
+      return names.of(code) || code;
+    } catch {
+      return code;
+    }
+  };
+  const dialog = $("dialog");
+  const search = $("#search");
+  const select = $("#language");
+  const link = (label, url) => {
+    const a = make("a", label);
+    a.href = url;
+    return a;
+  };
+  const extra = [
+    {
+      id: "english-ultimate-audio",
+      name: "English Ultimate Audio",
+      kind: "audio",
+      version: "1.0.1",
+      size: 2070899231,
+      clips: 450595,
+      description: "450,595 offline pronunciation clips for English.",
+      lang: "en",
+    },
+    {
+      id: "japanese-ultimate-audio",
+      name: "Japanese Ultimate Audio",
+      kind: "audio",
+      version: "1.0.1",
+      size: 3163577748,
+      clips: 472955,
+      description: "472,955 offline pronunciation clips for Japanese.",
+      lang: "ja",
+    },
+    {
+      id: "korean-ultimate-audio",
+      name: "Korean Ultimate Audio",
+      kind: "audio",
+      version: "1.0.1",
+      size: 396853954,
+      clips: 119167,
+      description: "119,167 offline pronunciation clips for Korean.",
+      lang: "ko",
+    },
+    {
+      id: "mandarin-ultimate-audio",
+      name: "Mandarin Ultimate Audio",
+      kind: "audio",
+      version: "1.0.1",
+      size: 891516540,
+      clips: 232900,
+      description: "232,900 offline pronunciation clips for Mandarin.",
+      lang: "zh",
+    },
+    {
+      id: "spanish-ultimate-audio",
+      name: "Spanish Ultimate Audio",
+      kind: "audio",
+      version: "1.0.1",
+      size: 1890292508,
+      clips: 433736,
+      description: "433,736 offline pronunciation clips for Spanish.",
+      lang: "es",
+    },
+  ];
+  const entries = [];
+  let filter = "";
+  const share = async (button, url) => {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, url });
+        return;
+      } catch (e) {
+        if (e.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch {
+      window.prompt("Copy this link", url);
+      return;
+    }
     button.textContent = "Copied";
-  } catch {
-    button.textContent = "Copy failed";
+    setTimeout(() => (button.textContent = "Share"), 1400);
+  };
+  $("#share").onclick = (e) => share(e.currentTarget, root.href);
+  const fold = (str) =>
+    str.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
+  function icon(p) {
+    const box = make("i", p.kind === "audio" ? "♫" : p.name.slice(0, 1));
+    if (p.iconUrl && /^icons\/[\w/-]+\.png$/.test(p.iconUrl)) {
+      const img = make("img");
+      img.alt = "";
+      img.src = new URL(p.iconUrl, root);
+      img.onerror = () => (box.textContent = p.name.slice(0, 1));
+      box.replaceChildren(img);
+    }
+    return box;
   }
-  window.setTimeout(() => {
-    button.textContent = original;
-  }, 1200);
-}
-
-function formatBytes(bytes) {
-  if (!Number.isFinite(bytes)) return "Unknown size";
-  if (bytes < 1024) return `${bytes} B`;
-  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
-  return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
-}
-
-function escapeHtml(value) {
-  return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  })[char]);
-}
-
-function escapeAttribute(value) {
-  return escapeHtml(value).replace(/`/g, "&#96;");
-}
+  function describe(p) {
+    return p.clips
+      ? p.clips.toLocaleString("en-US") + " clips"
+      : p.languages.length > 3
+        ? p.languages.length + " languages"
+        : p.languages.join(", ");
+  }
+  function size(p) {
+    const unit = p.size >= 1e9 ? "GB" : "MB";
+    return (p.size / (unit === "GB" ? 1e9 : 1e6)).toFixed(2) + " " + unit;
+  }
+  function detail(p) {
+    const body = $("#detail");
+    const description = p.clips ? p.description : p.languages.join(", ");
+    body.className = p.kind;
+    body.replaceChildren(
+      icon(p),
+      make("h2", p.name),
+      make("p", description),
+      make(
+        "p",
+        [types[p.kind], "v" + p.version, size(p), p.contentRating]
+          .filter(Boolean)
+          .join(" · "),
+      ),
+    );
+    const actions = make("div", null, "actions");
+    const install = link(
+      "Install in Manatan",
+      "manatan://add-repo?creation=Manatan-Community%2Fextensions&project=" +
+        encodeURIComponent(p.id),
+    );
+    const copy = make("button", "Share");
+    copy.onclick = () =>
+      share(copy, new URL("?project=" + encodeURIComponent(p.id), root).href);
+    actions.append(install, copy);
+    const tag = encodeURIComponent(p.id + "-v" + p.version);
+    const releases =
+      "https://github.com/Manatan-Community/extensions/releases/";
+    const download =
+      p.kind === "audio"
+        ? link("View release files", releases + "tag/" + tag)
+        : link(
+            "Download package",
+            releases +
+              "download/" +
+              tag +
+              "/" +
+              encodeURIComponent(p.id + "-" + p.version + ".manatanext"),
+          );
+    const packageLink = download.href;
+    const copyUrl = make("button", "Copy URL");
+    copyUrl.onclick = () => copyText(copyUrl, packageLink);
+    const links = make("div", null, "endpoint-grid");
+    links.append(download, copyUrl);
+    body.append(actions, links);
+    dialog.showModal();
+  }
+  dialog.onclick = (e) => {
+    if (e.target === dialog) dialog.close();
+  };
+  function render() {
+    const words = fold(search.value).split(/\s+/).filter(Boolean);
+    const visible = entries.filter(
+      (p) =>
+        (!filter || p.kind === filter) &&
+        (!select.value || p.languages.includes(select.value)) &&
+        words.every((word) => p.key.includes(word)),
+    );
+    $("#list").replaceChildren(
+      ...visible.map((p) => {
+        const card = make("button", null, "project " + p.kind);
+        const label = make("span");
+        label.append(
+          make("small", types[p.kind]),
+          make("strong", p.name),
+          make(
+            "small",
+            describe(p) +
+              " · " +
+              size(p) +
+              (p.contentRating === "adult" ? " · 18+" : ""),
+          ),
+        );
+        card.append(icon(p), label, make("span", "›"));
+        card.onclick = () => detail(p);
+        return card;
+      }),
+    );
+    $("#results").textContent = visible.length
+      ? visible.length + " of " + entries.length + " projects"
+      : "No matching projects. Try another search or language.";
+  }
+  function show() {
+    for (const p of entries) {
+      const langs = (p.sources || []).map((s) => s.lang).filter(Boolean);
+      p.languages = [
+        ...new Set(
+          langs.length ? langs.map(language) : [language(p.lang || "all")],
+        ),
+      ];
+      p.key = fold(
+        [
+          p.name,
+          p.id,
+          types[p.kind],
+          ...p.languages,
+          ...langs,
+          ...(p.sourceNames || []),
+        ].join(" "),
+      );
+    }
+    entries.sort((a, b) => a.name.localeCompare(b.name, "en"));
+    for (const name of [...new Set(entries.flatMap((p) => p.languages))].sort())
+      select.add(new Option(name, name));
+    for (const [key, label] of Object.entries({ "": "All", ...types })) {
+      const count = entries.filter((p) => !key || p.kind === key).length;
+      if (!count) continue;
+      const chip = make("button", label + " " + count);
+      chip.setAttribute("aria-pressed", String(!key));
+      chip.onclick = () => {
+        filter = key;
+        for (const item of $(".chips").children)
+          item.setAttribute("aria-pressed", String(item === chip));
+        render();
+      };
+      $(".chips").append(chip);
+    }
+    search.oninput = select.onchange = render;
+    render();
+    const requested = entries.find((p) => p.id === params.get("project"));
+    if (requested && landing) detail(requested);
+  }
+  async function load() {
+    try {
+      const response = await fetch(new URL("catalog.min.json", root), {
+        cache: "no-cache",
+      });
+      if (!response.ok) throw Error();
+      for (const p of await response.json())
+        entries.push({ ...p, kind: p.contentType });
+    } catch {
+      $("#warning").textContent =
+        "Extensions couldn’t load. Refresh to try again.";
+    }
+    if (!legacy) entries.push(...extra);
+    show();
+  }
+  load();
+})();
